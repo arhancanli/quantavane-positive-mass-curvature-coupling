@@ -1,0 +1,645 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.05cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{corollary}{Corollary}
+\newtheorem{lemma}{Lemma}[section]\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}\newtheorem{remark}[lemma]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}\newcommand{\half}{\tfrac12}\newcommand{\eps}{\varepsilon}
+\newcommand{\lP}{\ell_{\rm P}}\newcommand{\cl}{{\rm cl}}\newcommand{\inn}{{\rm in}}\newcommand{\q}{{\rm q}}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\cA}{\mathcal A}\newcommand{\cE}{\mathcal E}\newcommand{\cG}{\mathcal G}\newcommand{\cV}{\mathcal V}\newcommand{\cW}{\mathcal W}
+\newcommand{\av}[1]{\langle#1\rangle}\newcommand{\dvol}{d{\rm vol}}\newcommand{\dv}{dv}\newcommand{\rh}{\hat r}
+\newcommand{\gt}{\tilde g}\newcommand{\nt}{\tilde n}\newcommand{\ut}{\tilde u}\newcommand{\kt}{\tilde k}\newcommand{\Kt}{\tilde K}\newcommand{\Yt}{\tilde Y}\newcommand{\dvt}{d\tilde v}
+\newcommand{\Yh}{\widehat Y}\newcommand{\bb}{\mathsf b}\newcommand{\am}{\mathsf a}\newcommand{\ms}{\mathsf m}\newcommand{\vp}{\varpi}
+\newcommand{\Tz}{T^{\circ}}\newcommand{\Tx}{T^{\xi}}\newcommand{\Th}{\mathsf T}\newcommand{\Fl}{\mathsf P}\newcommand{\tf}{\mathfrak t}\newcommand{\Qt}{Q}
+\newcommand{\Vi}{\mathsf v}\newcommand{\one}{\mathbf 1}
+\newcommand{\PM}{\cite{PM}}\newcommand{\Pn}[1]{\cite[#1]{PM}}\newcommand{\Mn}[1]{\cite[#1]{M1}}
+\emergencystretch=2.5em\linespread{0.97}
+\title{\vspace{-14mm}Positive mass and curvature coupling\\in semiclassical gravity}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 31 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A scalar field that is coupled to the curvature by a term $\xi R\phi^2$ violates the energy conditions already as a classical field, and for the quantum field averages of the energy density have no lower bound that is independent of the state (Fewster and Osterbrink). We show that under stated conditions this does not make the total mass negative. Let $F=1-8\pi G\,\xi\av{\phi^2}$. The main conditions are that $F$ has a positive lower bound and tends to $1$ at infinity, and that the metric and $F$ vary only above a length $L\ge C\,\Theta_*^{1/2}\lP$, where $\lP$ is the Planck length and $\Theta_*$ is the number of light fields plus the size of two renormalisation constants. We also assume a solution of the semiclassical Einstein equation in one good chart, maximal slices for the metric $Fg$, a bound for one integral of the gradient of the metric, and that ripples do not dominate. Then the total mass is not negative, and it is zero only for flat space without quanta. The coupled fields may have any masses and one common coupling $\xi$ of any size and sign; for different couplings we use one more condition. Free Dirac and Maxwell fields, minimally coupled scalar fields and classical matter that obeys the dominant energy condition may be present as well. The reason is simple. The equation is linear in the expectation values. So the coupling can be moved into the metric exactly, with the function $\av{\phi^2}$ in place of the operator, and a second change of the metric removes the potential $\xi R$. Without $F>0$ the statement is false for initial data: for $\xi=1$ and $\xi=1/6$ we give exact certificates of classical data with positive dust and negative mass. They say nothing about the evolution. The constants are not computed and the solution is assumed, so nothing is claimed about any given star. The change of the metric is known for classical fields since Bekenstein (1974).
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question and the answer}
+If matter obeys the dominant energy condition, the total mass of an isolated system is not negative (Schoen and Yau \cite{SY1,SY2}, Witten \cite{Wi}). Quantum fields violate the condition. In \PM{} we proved $M\ge0$, under conditions on the solution, for systems that contain free quantum fields: minimally coupled scalar fields and Dirac fields of any masses, and Maxwell fields. A scalar field can also be coupled to the scalar curvature $R$ directly,
+$$\Box\phi=(\ms^2+\xi R)\,\phi ,$$
+and \PM{} names this case as open. It is harder for a simple reason. The stress tensor then contains second derivatives of $\phi^2$. So already a classical wave can have a negative energy density, any number of quanta can be put into such a wave, and Fewster and Osterbrink \cite{FO} show that averages of the energy density of the quantum field are unbounded from below on the Hadamard states. The quantum inequality on which \PM{} rests has no direct analogue.
+
+We show that the total mass is still not negative, under the conditions of \PM{} and one new condition. With units $c=1$, $\lP^2=\hbar G$, let
+\begin{equation}\label{F}
+F=1-8\pi G\sum_i\xi_i\,\av{\phi_i^2} .
+\end{equation}
+The new condition is that $F$ has a positive lower bound and tends to $1$ at infinity. $G/F$ plays the part of the gravitational constant at a place, so the condition says that it keeps its sign and stays bounded. In words:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \emph{Positive mass (Theorems~\ref{T1} and~\ref{T2}).} $M\ge0$ if $F\ge c>0$, $F\to1$ at infinity, and the metric and $F$ vary only above a length $L\ge C\,\Theta_*^{1/2}\lP$ and not mainly by ripples of this length. As in \PM{} a solution in one good chart is assumed and one integral of the gradient of the metric has to be bounded. The coupled fields may have any masses, and $\xi$ any size and sign. If the couplings of the fields are different, we assume in addition that the wells of the potentials $\xi_iR$ are bounded in one more integral. Neither the size of the system nor the masses enter the constants. They depend on the bounds for the metric, on the lower bound of $F$ and on $|\xi|$. They are not computed.
+\item \emph{Large $N$ (Corollary~\ref{C2}).} The same method applies to the leading-order large-$N$ equations of a quartic $O(N)$ model, if the coupling at the length $L$ is weak. These are equations for $N$ linear fields in a potential that they produce together.
+\item \emph{Energy and momentum (Corollary~\ref{C3}).} $E\ge(1-\delta)|P|$ with a small $\delta$, under similar conditions.
+\item \emph{What fails without $F>0$ (Proposition~\ref{neg}).} For $\xi=1$ and $\xi=1/6$ there are smooth, complete, asymptotically flat initial data on $\R^3$ with a classical coupled field and dust of positive density whose mass is negative. $F$ is negative in the middle. This is shown by exact certificates. The data satisfy the constraints; nothing is said about their evolution.
+\end{itemize}
+For $\xi=1/6$ the bound $F\ge\half$ means $\av{\phi^2}\le3/(8\pi G)$, a field of $0.35$ Planck masses. For heat radiation of temperature $T$, $\av{\phi^2}=T^2/12$, it holds up to $1.2$ Planck temperatures. So the condition is weak in ordinary situations, and it is a real restriction on states and on very large $|\xi|$.
+
+\emph{What the theorems do not say.} They assume that the solution, the chart and the slices exist, and the constants are not computed. So they do not cover a given star or any other given system. They do not say that a negative mass is excluded in nature, and they do not treat the stability of any solution. The fields are free, apart from Corollary~\ref{C2}, which is about the stated equations only.
+
+\subsection{Setting}\label{sec:set}
+The setting is that of \Pn{Section 1.2}; we repeat what is needed. $C,c>0$ depend only on the numbers $\Lambda$ below, unless something else is said, and may change from line to line.
+
+\smallskip\noindent\textbf{Fields and equation.} There are $n_0$ real scalar fields with couplings $\xi_i\in\R$ and masses $\ms_i\ge0$, among them minimally coupled ones, $\xi_i=0$, and Dirac and Maxwell fields as in \PM. All are free and in Hadamard states of finite energy. For one scalar field with the coupling $\xi$ and mass $\ms$ let
+\begin{equation}\label{tensors}
+\begin{gathered}
+\Tz_{ab}=\partial_a\phi\,\partial_b\phi-\half g_{ab}\bigl(g(d\phi,d\phi)+\ms^2\phi^2\bigr),\\
+\Tx_{ab}=\Tz_{ab}+\xi\,(g_{ab}\Box-\nabla_a\nabla_b+G_{ab})\,\phi^2 ,
+\end{gathered}
+\end{equation}
+the minimal tensor and the stress tensor of the field. $G_{ab}$ is the Einstein tensor, the signature is $(-+++)$. The equation, with vanishing cosmological constant, is
+\begin{equation}\label{SCE}
+G_{ab}=8\pi G\Bigl[T^\cl_{ab}+\sum_i\av{\Tx_{ab}}_i+\av{T_{ab}}_{\rm Dirac}+\av{T_{ab}}_{\rm Maxwell}\Bigr].
+\end{equation}
+$T^\cl$ is symmetric, conserved and obeys the dominant energy condition; it may vanish. The expectation values are renormalised as usual \cite{Wa,HW1,HW2}: locally covariant, conserved, zero in the vacuum of flat space. For the sum of all fields two numbers remain free, $\hbar c_3I_{ab}+\hbar c_4J_{ab}$ with the local tensors $I$, $J$ of $\int R^2$ and $\int{\rm Ric}^2$ as in \Pn{(1.5)}. The terms $\ms_i^2G_{ab}$ belong to Newton's constant, and $G>0$ is the constant measured far away. $\Phi_i=\av{\phi_i^2}$, $c_3(L)$ and $c_4(L)$ are normalised at the length $L$, see Section~\ref{sec:ren}. A normalisation at another length changes $\Phi_i$ by $\hbar\log(\cdot)$ times a multiple of $R$. This changes $F$, but not \eqref{SCE}. Let
+\begin{equation}\label{Th}
+\Theta_*=|c_3(L)|+|c_4(L)|+\sum_i\min\bigl(1,(\ms_iL)^{-2}\bigr),\qquad\text{the sum over all fields}.
+\end{equation}
+
+\smallskip\noindent\textbf{Hypotheses.} The \emph{local scale} is a smooth function $\ell\ge L$ on $\R^3$ with $|d\ell|\le1$, $|\partial^j\ell|\le C_j\ell^{1-j}$ and $\ell\ge c_*|\xi|$ for large $|\xi|$, and $\Omega_a=\{(\tau,\xi)\in\R\times\R^3:|\tau|<a\,\ell(\xi)\}$. (The coupling $\xi$ and the point $\xi\in\R^3$ will not be confused.) We write $\gt=Fg$.
+
+\smallskip\noindent\textbf{(H1) Good chart.} $g$ satisfies condition (C1) of \PM{} on $\Omega_a$: lapse, shift and space metric $(N,\beta,\gamma)$ are comparable to $(1,0,\delta)$, the shift only bounded, and $q=(N-1,\beta,\gamma-\delta)$ satisfies $|\partial^jq|\le\Lambda_j\ell^{-j}$ and $q=O(1/|\xi|)$. Moreover $1/\Lambda_0\le F\le\Lambda_0$, $|\xi_i|\le\Lambda_0$, and $F-1=O(|\xi|^{-1-\nu})$ with two derivatives, each of which gains $1/|\xi|$; $\nu>0$.
+
+\smallskip\noindent\textbf{(H2) Maximal slices of $\gt$.} On $\{|\tau|\le aL\}$ there is a function $t$ with $t=0$ on $\{\tau=0\}$ whose level sets are maximal \emph{for the metric $\gt$}, with the properties in (C2) of \PM: $|\partial_\tau^i\partial_\xi^jt|\le\Lambda_{ij}L^{1-i}\ell^{-j}$, $\partial_\tau t\ge\Lambda_0^{-1}$; the slices have the $\gt$-metric $\ut^4\kt$, where $\kt$ is scalar-flat with one global harmonic chart $x$, and $\Lambda_0^{-1}\delta\le\kt\le\Lambda_0\delta$, $\Lambda_0^{-1}\le\ut\le\Lambda_0$, with the decay stated there. $\nt$ is the future unit normal for $\gt$ and $\Kt$ the second fundamental form. The vector field
+\begin{equation}\label{y}
+y:=\Yt-X,\qquad\Yt:=\ut^{-2}\,\nt,\quad X:=\partial_\tau,
+\end{equation}
+satisfies $|\partial_\tau^i\partial_\xi^jy|\le\Lambda_{ij}L^{-i}\ell^{-j}$ and $y=O(1/|\xi|)$.
+
+\smallskip\noindent\textbf{(H3) Equation.} \eqref{SCE} holds on $\Omega_a$. $T^\cl$ and the sum of all quantum terms are $O(|\xi|^{-3-\nu})$.
+
+\smallskip\noindent\textbf{(H4) Deflections do not add up.} $\sup_\xi\int|\partial q_0(\xi')|\,|\xi-\xi'|^{-2}\,d^3\xi'\le\Lambda_D$ with $q_0=q(0,\cdot)$. This is (C4) of \PM.
+
+\smallskip\noindent\textbf{(H5) Wells} (only for different couplings). For each scalar field with $V_i=\xi_iR\ne0$ let
+\begin{equation}\label{W}
+W_i(\xi)=\sum_{0\le j\le m}\ell^j\sup_{B(\xi)}|\partial^jV_i|,\qquad B(\xi)=\{|\xi'-\xi|\le\tfrac14\ell(\xi),\ |\tau|\le2\theta\ell(\xi')\}.
+\end{equation}
+Then $W_i\le W_0+\Lambda_V\rh^{-2}$ with $\sup_\xi\int W_0(\xi')\,|\xi-\xi'|^{-1}\,d^3\xi'\le\Lambda_V$ and $\rh=(R_0^2+|\xi|^2)^{1/2}$ for some $R_0\ge\ell(0)$.
+
+\smallskip
+$\Lambda$ stands for $a$, $\Lambda_0,\Lambda_j,\Lambda_{ij},C_j,\Lambda_D$, and for $\Lambda_V$ if (H5) is used. The numbers in the $O(\cdot)$ conditions, $\nu$ and $c_*$ enter no estimate. $M$ is the ADM energy of the slices for $\gt$; by Lemma~\ref{same} it is that of $g$.
+
+\emph{Remarks.} (i) (H2) and the bounds for $y$ are also conditions on the state: $L$ has to be a length below which $\av{\phi^2}$ has no noticeable structure. Quanta of short wavelength are allowed if $\av{\phi^2}$ is smooth, as in heat radiation. (ii) On one slice $F>0$ and $F\to1$ already give a positive lower bound. The number $\Lambda_0$ matters for the constants. (iii) $\Lambda_V$ in (H5) may be any number; only the constants depend on it. For a system with one scale, that is, if $\ell$ is comparable to $(L^2+|\xi|^2)^{1/2}$ and $|\partial^jq|\le\Lambda_j(L/\ell)^\beta\ell^{-j}$ with $\beta>0$, (H4) and (H5) hold by themselves, because $W\le CL^\beta\ell^{-2-\beta}$. If $|R|$ is comparable to $G$ times a positive density that varies on the scale $\ell$, the left side of (H5) is comparable to the largest Newtonian potential. (iv) A field with a value $v\ne0$ at infinity, $\phi=v+O(1/|\xi|)$, is not covered. The constant limit of $F$ could be absorbed in $G$, but in general $F$ then has a term $1/|\xi|$, and the masses of $g$ and $\gt$ differ. This difference is well known from scalar--tensor gravity.
+
+\smallskip\noindent\textbf{Quantities.} Let $\chi_0\in C_c^\infty((-\half,\half))$ be real with $\int\chi_0^2=1$. For a number $\theta\in(0,a/8]$ let $\theta_1=\theta/\Lambda_0$ and $\eta_L(t)=(\theta_1L)^{-1}\chi_0(t/\theta_1L)^2$; this function is called $F(t)$ in \PM. On its support, the \emph{window}, $|\tau|\le\half\theta L$. With a finite number $m=m(\Lambda)$ of derivatives let
+\begin{equation}\label{D}
+\begin{gathered}
+D(\xi)=\sum_{1\le j\le m}\ell^{j-1}\sup_{B(\xi)}|\partial^jq|+\sum_{i\ge0,\,j\ge1,\,i+j\le m}L^i\ell^{j-1}\sup_{|\xi'-\xi|\le\ell/4,\ t\in\operatorname{supp}\eta_L}|\partial_t^i\partial_\xi^jy|,\\
+\cG=\int_{\R^3}D^2\,d^3\xi,\qquad
+\cE=\int\eta_L\,dt\int\bigl(|\partial\kt|^2+|\partial\ut|^2+|\Kt|^2+|\partial F|^2+|\nt(F)|^2\bigr)\,d^3x .
+\end{gathered}
+\end{equation}
+Both are lengths. $\cE$ is the gradient energy of $\gt$ and of $F$. For a symmetric tensor let
+\begin{equation}\label{flux}
+\Fl[T]=\int\eta_L\,dt\int T_{ab}\,n^a\Yt^b\,\dv ,
+\end{equation}
+where $n$ and $\dv$ are the unit normal and the volume of the slices \emph{for the metric $g$}. $m_\cl=\Fl[T^\cl]\ge0$. $E_\q\ge0$ is the sum over all fields of the energies that the fields would have in an auxiliary flat past. For minimally coupled fields this is $E_\inn$ of \PM; for coupled fields see Sections~\ref{sec:one}, \ref{sec:two} and~\ref{sec:mass}.
+
+\subsection{Results}
+\begin{theorem}[One coupling]\label{T1}
+Let all scalar fields with $\xi_i\ne0$ have the same coupling $\xi$, any real number, and any masses. Let {\rm(H1)} to {\rm(H4)} hold. For each $\Lambda_1$ there are $\theta$, $C'$ and $c'>0$, which depend on $\Lambda$ and $\Lambda_1$ only, and $c=c(\Lambda)>0$ with the following property. If $\cG\le\Lambda_1\cE$ for the quantities formed with this $\theta$ and if $L\ge C'\,\Theta_*^{1/2}\,\lP$, then
+$$M\ \ge\ \frac c{2G}\,\cE+m_\cl+c'\,E_\q\ \ge\ 0 .$$
+In this case $M=0$ only if $g$ is flat on $\{|\tau|\le\theta\ell\}$, $T^\cl=0$ there, and every field is in the vacuum of Minkowski space.
+\end{theorem}
+Conformal coupling is the case $\xi=\frac16$, $\ms=0$. The condition $\cG\le\Lambda_1\cE$ says that ripples do not dominate, as in \PM. A wave of $\av{\phi^2}$ belongs to these ripples, and its gradient is weighed by $|\partial F|^2$ in $\cE$. In \Pn{Corollary 2} it is shown that this condition cannot simply be omitted there.
+
+\begin{theorem}[Different couplings]\label{T2}
+Let {\rm(H1)} to {\rm(H5)} hold, with any couplings and masses.\\
+{\rm(a)} For a $\theta=\theta(\Lambda)$\quad$\displaystyle M\ \ge\ \frac cG\,\cE+m_\cl+c\,E_\q-C\,\Theta_*\,\frac\hbar{L^2}\,\cG .$\\[2pt]
+{\rm(b)} If $\cG\le\Lambda_1\cE$ and $L\ge C'(\Lambda)\,(\Theta_*\Lambda_1)^{1/2}\,\lP$, then $M\ge\frac c{2G}\cE+m_\cl+c\,E_\q\ge0$, and $M=0$ only as in Theorem~\ref{T1}.
+\end{theorem}
+For $\xi_i=0$ this is Theorem 1 of \PM{} without a term with the stresses in $\cE$. Theorem~\ref{T1} does not need (H5); Theorem~\ref{T2} gives a bound also if ripples dominate.
+
+\begin{corollary}[Large $N$]\label{C2}
+Under the hypotheses stated in Section~\ref{sec:N}, among them a weak coupling at the length $L$ and $L\ge C\Theta_*^{1/2}\lP$, the total mass is not negative for solutions of the leading-order large-$N$ equations \eqref{Neq} of a quartic $O(N)$ model.
+\end{corollary}
+\begin{corollary}[Energy and momentum]\label{C3}
+Under the hypotheses stated in Section~\ref{sec:EP} $E\ge(1-\delta)|P|$ with $\delta$ of the order $\Theta_*^{1/2}\lP/L$, and $(\lP/L)^{1/2}$ if there are Dirac fields.
+\end{corollary}
+
+Two propositions show the range of the theorems. The first says that the class contains systems in which the energy condition fails at classical size.
+\begin{proposition}\label{ex}
+Let $\xi\ne0$, one massless field with this coupling, and the renormalisation constants, fixed at some length, be given. There are $\eps$, $\Lambda$, $\Lambda_1$ and $L_0$, and for $L\ge L_0$ solutions that satisfy all hypotheses of Theorem~\ref{T1} and of Theorem~\ref{T2}(b), in which the field is in a coherent state and the energy density $\av{\Tx_{ab}}n^an^b$ of the field and the total energy density $G_{ab}n^an^b/8\pi G$ are both negative on an open set around the centre for each $|\tau|\le aL$. Both are of the order $-\eps^2/(GL^2)$, without a factor $\hbar$. The metric is chosen, and $T^\cl$ is read off from \eqref{SCE}.
+\end{proposition}
+\begin{proposition}[Initial data with $F<0$]\label{neg}
+{\rm(a)} Let $\xi=1$ and
+$$\phi^2=\frac{125}{\pi G}\,\frac1{(1+r^2)^2},\qquad\chi=1-\frac35(1+r^2)^{-1/2}-\frac3{10}(1+r^2)^{-1} .$$
+{\rm(b)} Let $\xi=\frac16$, $\phi=\bigl(\frac3{4\pi G}\bigr)^{1/2}160\,(Y^{40}+\frac1{100}Y^4)$ with $Y=(1+r^2)^{-1/2}$, and $\chi$ the cubic spline in $Y$ with the $25$ rational coefficients in the program \texttt{negative\_mass\_data.py}. ($\chi$ is of class $C^2$ and can be made smooth without a change in what follows.)\\
+In both cases the initial data with the metric $\chi^4\delta$ on $\R^3$, $K=0$, the classical massless field $\phi$, $\dot\phi=0$, and dust at rest satisfy the constraints of \eqref{SCE} with $\hbar=0$, and the density of the dust is positive everywhere and $O(r^{-4})$. The mass is $GM=-\frac65$ in case {\rm(a)} and $GM=-0.199998$ in case {\rm(b)}, in the unit of length in which $r$ is measured. $F$ is negative in the middle: $F(0)=-999$ in case {\rm(a)}, with $F=0$ at $r=5.53$.
+\end{proposition}
+The fields are $6.3$ and $79$ Planck masses in the middle. By Lemma~\ref{frame} such data do not exist with $F>0$ everywhere, see Section~\ref{sec:cl}. So $F>0$ cannot simply be dropped. The data only satisfy the constraints. We do not know their evolution, and the equations degenerate where $F=0$.
+
+\subsection{Why it is true}
+\emph{What violates the energy condition can be moved.} The dangerous part of \eqref{tensors} is $\xi(g\Box-\nabla\nabla+G)\phi^2$. It depends on the state only through the function $\Phi=\av{\phi^2}$, and it is what one gets if the metric is multiplied by a function. So we bring it to the left side. What remains on the right side are the minimal tensors, divided by $F$, and the stress tensor of a classical massless field proportional to $\log F$, which has the good sign. This is the classical change of the metric of Bekenstein \cite{Be}. Here it is used for expectation values. No expansion in $G$ is made and no composite operator occurs, because $F$ contains the function $\av{\phi^2}$ and not the operator $\phi^2$.
+
+\emph{A formula.} Take a classical massless field at rest, the space metric $u^4\delta$ and no other matter. Then (Section~\ref{sec:cl})
+\begin{equation}\label{exact}
+M=\int\frac12\,u\,F^{-3/4}\,|\partial\phi|^2\,d^3x+\frac3{32\pi G}\int u\,F^{-7/4}\,|\partial F|^2\,d^3x .
+\end{equation}
+For $F>0$ both terms are positive, although the energy density $\Tx(n,n)$ can have any sign.
+
+\emph{What the potential does.} The minimal tensor is not conserved for a field with a potential, $\nabla^a\Tz_{ab}=\half\xi R\,\partial_b\phi^2$. In a well of the potential long waves of $\phi$ can have more potential than gradient energy, and such waves grow. But the function $w$ with $\Box w=\xi Rw$ grows in the same way, and $\phi/w$ is a \emph{minimally} coupled field for the metric $w^2g$, for every $\xi$. If $w=1$, $dw=0$ in the middle of the short window of time that is used, then $w$ is close to $1$ there. The difference of the two energies contains $\phi^2$ only through the sum of all $\av{\phi_i^2}$, and this is known: it is $(1-F)/8\pi G\xi$. This is the point at which one common coupling is used.
+
+\emph{What pays.} The gradient energy of the metric and of $F$ pays for the quantum errors, as in \PM. The quotient of error and gain in a cell of size $L$ is $\Theta_*\lP^2/L^2$.
+
+\subsection{Relation to earlier work}\label{sec:rel}
+\emph{The change of the metric.} Bekenstein \cite{Be} generates solutions of Einstein's equation with a conformally coupled classical field from solutions with an ordinary scalar field. For any $\xi$ and with the factor $F$ the map is described, for example, by Kontou and Sanders \cite[Section 2.3]{KS} with references. For classical fields positivity of the mass for $F>0$ follows from it and from the classical theorem at once. We do not claim this part.
+
+\emph{Positive energy for classical fields of this kind.} Hafemann, Kontou and Procter \cite{HKP} prove, with their averaged energy condition and without a change of the metric, $E\ge0$ for time-symmetric data with a classical field, $0\le\xi\le\frac14$ and $|\phi|<(8\pi G\xi)^{-1/2}$, which is $F>0$, and $E\ge|P|$ for other data under further bounds. They remark, crediting Fewster, that a change of the metric and of the field makes the field minimally coupled, and that the equivalence of the two descriptions is not obvious. The quantum field in \cite{HKP} is minimally coupled. In scalar--tensor and nonlinear gravity the use of the second metric for energy is old. Soko\l owski \cite{So} proposes positivity of energy as the criterion that selects one of the conformally related metrics. Magnano and Soko\l owski \cite{MS} prove for a large class of nonlinear Lagrangians that the ADM energy is positive for solutions close to flat space, and their proof rests on the second metric. All this is classical.
+
+\emph{Negative energy and the sign of $F$.} Barcel\'o and Visser \cite{BV0,BV} find static traversable wormholes with conformally coupled fields and then with fields of every coupling $\xi>0$. The fields have to reach values above about $\xi^{-1/2}$ Planck masses, and they point out that the effective gravitational constant can change its sign from one side of such a wormhole to the other. See also their review \cite{BV2}. So it is known that strange things happen when $F$ changes its sign. Proposition~\ref{neg} adds examples of regular complete data on $\R^3$ with positive dust and negative mass. We do not know whether such examples have been given before.
+
+\emph{Quantum fields.} Fewster and Osterbrink \cite{FO} show that there is no lower bound that is independent of the state, and derive one that depends on it. This is consistent with our result: our bound is for the minimal tensors, and the rest sits in $F$, on which we have a hypothesis. Flanagan and Wald \cite{FW} study averages of the energy along light rays for a massless quantum field with \emph{any} $\xi$ in semiclassical gravity, in perturbation theory around flat space and on lengths far above the Planck length. They find a positive result, except for the vacuum, if the integral is averaged across the light rays as well, on the Planck scale. For classical fields their formula (2.5) for a light ray contains the same factor $1-8\pi G\xi\phi^2$. Our statement is about the total mass, and it is not perturbative in $G$; on the other hand it needs a longer list of hypotheses. Fliss, Freivogel, Kontou and Pardo Santos \cite{FFKP} treat the coupling as part of an effective theory with bounded field values, $|8\pi G\xi\phi^2|\ll1$. They show the averaged null energy condition and a bound for smeared null energies under this assumption, and they discuss the change of the metric inside the path integral, where it produces further interactions. The moral is the same: the coupling does little harm as long as $F$ stays near $1$. The use of the function $\av{\phi^2}$ in a statement on the total mass is not there.
+
+\emph{Growing vacuum energy.} Lima and Vanzella \cite{LV} and Lima, Matsas and Vanzella \cite{LMV} show that the formation of a relativistic star can force the vacuum energy density of a coupled field to grow exponentially, for massless fields for example if $\xi>\frac16$ and the star is compact enough; see also \cite{LLMV}. This comes from the wells of $\xi R$. Theorem~\ref{T1} contains no condition on the wells apart from the bounds in (H1), which are the same for all metrics of the class. It uses a time of the order $\ell$ only, and it may be applied again and again as long as its hypotheses hold. It does not say how the growth ends, and in particular not whether $F$ stays positive.
+
+\emph{Large $N$.} The leading order of the $O(N)$ model was studied by Coleman, Jackiw and Politzer \cite{CJP}, who find that in four dimensions the model has a tachyon. We come back to this in Section~\ref{sec:N}. Hartle and Horowitz \cite{HH} use many conformally coupled fields in quantum gravity.
+
+We know \cite{Be,So,MS,BV0,BV2,LMV,LLMV,CJP,HH} from their abstracts, and \cite{HKP,KS,BV,FO,FW,FFKP,LV} in part, \cite{FO} apart from the abstract through \cite{KS,HKP}. The search for earlier work was limited, and we make no claim of priority. The proofs below use \PM{} (version 2.0) and \cite{M1} (version 1.0) by the numbers of their lemmas.
+
+\subsection{What is not shown}\label{sec:not}
+$F\ge1/\Lambda_0$ is assumed; what a solution does when $F$ approaches $0$ is open. Fields with a value at infinity, such as a Higgs field, are not covered. The constants are not computed. The existence of the solution, the chart and the slices is assumed. (H5) is used for different couplings, and we do not know whether it is needed. $E\ge|P|$ without $\delta$ is open for $\xi\ne0$. Of interacting fields only the leading order of large $N$ is treated. Horizons, other topologies, gravitons and charged fields are not treated.
+
+\section{The coupling goes into the metric}\label{sec:frame}
+\subsection{The equation for $Fg$}
+\begin{lemma}\label{frame}
+Let $\av{\Tz_{ab}}_i:=\av{\Tx_{ab}}_i-\xi_i(g_{ab}\Box-\nabla_a\nabla_b+G_{ab})\Phi_i$ and let $T^\circ$ be the sum of all these tensors and of those of the Dirac and Maxwell fields. For $F>0$ \eqref{SCE} is equivalent to
+\begin{equation}\label{fr}
+G_{ab}[Fg]=\frac{8\pi G}F\,\bigl(T^\cl_{ab}+T^\circ_{ab}\bigr)+\frac3{2F^2}\Bigl(\partial_aF\,\partial_bF-\half g_{ab}\,g(dF,dF)\Bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+\eqref{SCE} is linear in the expectation values. Bring the terms $G_{ab}\Phi_i$ to the left. Since $dF=-8\pi G\sum\xi_id\Phi_i$ the result is
+$$F\,G_{ab}+(g_{ab}\Box-\nabla_a\nabla_b)F=8\pi G\,(T^\cl_{ab}+T^\circ_{ab}) .$$
+For $\gt=e^{2\sigma}g$ one has $G[\gt]=G-2\nabla\nabla\sigma+2\,d\sigma\,d\sigma+g\,(2\Box\sigma+|d\sigma|^2)$, and with $\sigma=\half\log F$ this is
+\[G_{ab}[Fg]=G_{ab}+\frac1F(g_{ab}\Box-\nabla_a\nabla_b)F+\frac3{2F^2}\bigl(\partial_aF\partial_bF-\half g_{ab}|dF|^2\bigr).\qedhere\]
+\end{proof}
+The last term of \eqref{fr} is $8\pi G$ times the stress tensor of the classical massless field $(3/16\pi G)^{1/2}\log F$. The dominant energy condition refers to light cones only, so it is the same for $g$ and $\gt$ and does not change if a tensor is divided by $F>0$.
+\begin{lemma}\label{same}
+Under {\rm(H1)} the slices have the same ADM energy and momentum for $g$ and for $\gt$.
+\end{lemma}
+\begin{proof}
+$16\pi GM$ is the flux at infinity of $\partial_j\gamma_{ij}-\partial_i\gamma_{jj}$. For $F\gamma$ it changes by $-2$ times the flux of $\partial_iF=O(r^{-2-\nu})$ and by terms that are smaller. The second fundamental form changes by a term with $n(F)\,\gamma_{ij}=O(r^{-2-\nu})$ and by the factor $F^{1/2}$. (If $F-1$ were exactly $f/r$, the mass would change by $f/2G$.)
+\end{proof}
+\begin{lemma}[The flux does not see $F$]\label{fl}
+Let $\dvt$ be the volume of the slices for $\gt$. For every symmetric tensor $(F^{-1}T)(\nt,\nt)\,\ut^{-2}\,\dvt=T(n,\Yt)\,\dv$.
+\end{lemma}
+\begin{proof}
+$\nt=F^{-1/2}n$ and $\dvt=F^{3/2}\dv$, so the left side is $F^{-1}\,T(F^{-1/2}n,\Yt)\,F^{3/2}\,\dv$.
+\end{proof}
+$\Yt=\ut^{-2}F^{-1/2}\,n$ is a positive multiple of $n$, with bounds from (H1) and (H2), and tends to $X$ at infinity. The mass formula \Mn{(2.4)}, which rests on the work of Bray, Kazaras, Khuri and Stern \cite{BKKS}, holds for metrics with maximal slices as in (H2). We apply it to $\gt$. With \eqref{fr} and the three lemmas
+\begin{equation}\label{mass}
+M\ \ge\ \frac{c_0}G\,\cE+m_\cl+\Fl[T^\circ],\qquad c_0=c_0(\Lambda_0)>0 .
+\end{equation}
+Indeed the last term of \eqref{fr} contributes $\frac3{16\pi G}\int\eta_Ldt\int F^{-2}\,\half(|\nt(F)|^2+|dF|^2_{\gt})\,\ut^{-2}\,\dvt$, and this is the part of $\cE$ with $F$. $c_0$ does not depend on $\theta$. So the theorems are reduced to a lower bound for $\Fl[T^\circ]$, the flux of minimal tensors in the metric $g$.
+
+\subsection{Classical fields}\label{sec:cl}
+For $\hbar=0$ all tensors on the right side of \eqref{fr} obey the dominant energy condition. So $E\ge|P|$ for all complete asymptotically flat data with classical coupled fields, $F>0$ and $F-1=O(r^{-1-\nu})$, by the classical theorem for $\gt$ and Lemma~\ref{same}. Completeness of $\gt$ follows from $F\ge c>0$. As said above, we do not claim this. For \eqref{exact} let $\gamma=u^4\delta$, $K=0$, $\dot\phi=0$. Then $\ut=uF^{1/4}$ and $-4\,\ut^{-5}\Delta\ut=G[\gt](\nt,\nt)$, that is, by \eqref{fr} with $\Tz(n,n)=\half u^{-4}|\partial\phi|^2$,
+$$-\Delta\ut=\pi G\,u\,F^{-3/4}\,|\partial\phi|^2+\tfrac3{16}\,u\,F^{-7/4}\,|\partial F|^2 ,$$
+and $M=-(2\pi G)^{-1}\int\Delta\ut\,d^3x$. In lowest order the new part of the binding energy is $4\pi G\,\xi(1+6\xi)\int\phi^2|\partial\phi|^2d^3x$, which is negative for $-\frac16<\xi<0$ only.
+
+\section{A field in a potential}\label{sec:ren}
+Let $V$ be a smooth real function on space-time, and let $\phi$ be a quantum field with $\Box\phi=(\ms^2+V)\phi$ in a Hadamard state. With \eqref{tensors} one has for classical solutions $\nabla^a\Tz_{ab}=(\Box\phi-\ms^2\phi)\,\partial_b\phi=\half V\,\partial_b\phi^2$.
+\begin{lemma}\label{ward}
+For each length $\lambda$ there are renormalised expectation values $\Phi=\av{\phi^2}$ and $\av{\Tz_{ab}}$ that are locally covariant in $(g,V)$ and zero in the vacuum of flat space with $V=0$, that change by local terms if $\lambda$ is changed, whose differences for two states are the usual ones, and that satisfy for all smooth $(g,V)$
+\begin{equation}\label{wa}
+\nabla^a\av{\Tz_{ab}}=\half\,V\,\partial_b\Phi .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $\sigma_{\rm g}$ be half of the squared geodesic distance, $\alpha=1/8\pi^2$, and $\omega=\mathcal W-H$ the two-point function minus the parametrix $H=\alpha\hbar\,(\Delta^{1/2}/\sigma_{\rm g}+\mathsf v\log(\sigma_{\rm g}/\lambda^2))$, $\mathsf v=\sum\mathsf v_n\sigma_{\rm g}^n$, truncated at high order. A bracket $[\cdot]$ denotes the value on the diagonal, a prime a derivative in the second variable, and $\mathcal P=\Box-\ms^2-V$. Put
+$$\Phi=[\omega],\qquad T^H_{ab}=[\partial_a\partial'_b\omega]-\half g_{ab}\bigl([g^{cd}\partial_c\partial'_d\omega]+\ms^2[\omega]\bigr).$$
+$\omega$ is symmetric up to functions of high order of smoothness, so $[\partial'_b\omega]=\half\partial_b[\omega]$, and
+$$\nabla^aT^H_{ab}=[\Box\,\partial'_b\omega]-\half\ms^2\partial_b[\omega]=[\partial'_b\mathcal P\omega]+\half V\,\partial_b\Phi .$$
+Now $\mathcal P\omega=-\mathcal PH$, and the transport equations for the coefficients give, for every smooth potential, $\mathcal PH=\alpha\hbar\,\bigl(2g(d\sigma_{\rm g},d\mathsf v_1)+(\Box\sigma_{\rm g}+2)\,\mathsf v_1\bigr)+O(\sigma_{\rm g})$. With $[\nabla_c\partial'_b\sigma_{\rm g}]=-g_{cb}$, $[\Box\sigma_{\rm g}]=4$, $[\partial'_b\Box\sigma_{\rm g}]=0$ and the symmetry of $\mathsf v_1$, which holds for all smooth potentials \cite{Mo}, $[\partial'_b\mathcal PH]=\alpha\hbar\,(-2+6)\,\half\partial_b[\mathsf v_1]=2\alpha\hbar\,\partial_b[\mathsf v_1]$. So $T^H_{ab}+2\alpha\hbar\,g_{ab}[\mathsf v_1]$ satisfies \eqref{wa}. Subtract the constant multiple of $g_{ab}$ and the constant that make both expressions vanish in the flat vacuum with $V=0$.
+\end{proof}
+This is the method of Moretti \cite{Mo2} and of Hollands and Wald \cite{HW2}, with a potential. It is important that \eqref{wa} holds for \emph{all} $(g,V)$ and not only for $V=\xi R$, because we shall change $V$ in an auxiliary past.
+
+\emph{The length $L$.} For $\ms=0$ let $\av{\Tz}^{(L)}$ and $\Phi^{(L)}$ be the pair of Lemma~\ref{ward} for $\lambda=L$. For $\ms>0$ we ask first that the field decouples. For large $\ms$ both have asymptotic expansions in $\ms$ and $\log\ms$ with local coefficients, as in \Pn{Section 10.2}, and \eqref{wa} holds for each power of $\ms$ and of $\log\ms$ separately. Subtract the terms of the orders $\ms^4$, $\ms^2$, $\ms^0$ in $\av{\Tz}$ and of the orders $\ms^2$, $\ms^0$ in $\Phi$. Then \eqref{wa} remains true, and the rest is $O(\ms^{-2})$. If $\ms L\ge1$, this is the pair $(L)$. If $\ms L\le1$, we add the local terms by which the pair of a massless field with the same $(g,V)$ changes if $\lambda$ is changed from $1/\ms$ to $L$. They satisfy \eqref{wa}, too.
+\begin{lemma}\label{phys}
+Let $V=\xi R$. Then $\av{\Tz_{ab}}^{(L)}+\xi(g_{ab}\Box-\nabla_a\nabla_b+G_{ab})\Phi^{(L)}$ is conserved and locally covariant. The sum over all fields of every choice of $\av{\Tx_{ab}}$ that is allowed in \eqref{SCE} is equal to the sum of these tensors, and of the tensors of the other fields normalised in the same way, plus $\hbar c_3(L)I_{ab}+\hbar c_4(L)J_{ab}$, up to multiples of $\ms_i^2G_{ab}$, which are put into Newton's constant.
+\end{lemma}
+\begin{proof}
+$\nabla^a(g_{ab}\Box-\nabla_a\nabla_b+G_{ab})\Phi=-\half R\,\partial_b\Phi$, which cancels \eqref{wa}. The difference of two choices is a conserved local tensor of dimension four \cite{Wa,HW2}.
+\end{proof}
+This defines $c_3(L)$ and $c_4(L)$. For $\xi=0$ they are the numbers in \Pn{(1.6)}, if the massless fields there are normalised as in Lemma~\ref{ward}. For massless fields their change with $L$ is given by $a_3\log L$, $a_4\log L$ with $\pi^2(a_3,a_4)=\bigl(-\frac1{576}(1-6\xi)^2+\frac1{1440},-\frac1{480}\bigr)$, from the well-known heat kernel coefficients; the dependence on $\xi$ is the one in \cite[(3.34)]{FW}. In Theorem~\ref{T1} and~\ref{T2} $F$ is formed with $\Phi_i=\Phi_i^{(L)}$, and
+\begin{equation}\label{Tcirc}
+T^\circ=\sum_i\av{\Tz}_i^{(L)}+\av{T}^{(L)}_{\rm Dirac}+\av{T}^{(L)}_{\rm Maxwell}+\hbar c_3(L)\,I+\hbar c_4(L)\,J .
+\end{equation}
+
+\section{One common coupling}\label{sec:one}
+In this section all scalar fields with $\xi_i\ne0$ have the same coupling $\xi$. We prove Theorem~\ref{T1} for massless coupled fields. Masses of the coupled fields are added in Section~\ref{sec:mass}. Constants $C$, $c$ in this section do not depend on $\theta$; $C_\theta$, $c_\theta$ may.
+\subsection{A second change of the metric}
+\begin{lemma}\label{w}
+There is $a'=a'(\Lambda)\in(0,a]$ and a smooth function $w$ on $\{|\tau|\le a'\ell\}$ with
+$$\Box_gw=\xi R\,w,\qquad w=1\ \text{ and }\ dw=0\ \text{ on }\{\tau=0\},\qquad\half\le w\le2 .$$
+Let $\theta\le\frac14a'$. For $|\tau|\le2\theta\ell$ and a fixed number of derivatives $|\partial^\alpha(w-1)|\le C\,\ell^{1-|\alpha|}D$, and in the window $|dw|\le C\,\theta D$. At infinity $w-1=O(1/|\xi|)$. The metric
+$$h:=w^2g$$
+satisfies {\rm(C1)} of \PM{} on $\Omega_{a'}$ with constants that depend on $\Lambda$ only, and {\rm(C4)} with the same $\Lambda_D$.
+\end{lemma}
+\begin{proof}
+If $a'$ is small, the causal curves from the points of $\{|\tau|\le a'\ell\}$ to $\{\tau=0\}$ stay in $\Omega_a$, so $w$ exists by the linear Cauchy problem. $v=w-1$ satisfies $\Box v=\xi R(1+v)$ and has zero data. In units of $\ell(\xi)$ the coefficients and $R$ are bounded with their derivatives, and by finite speed of propagation energy estimates can be used in boxes of size $\ell/8$. So $|\partial^\alpha v|\le C\ell^{2-|\alpha|}\,W_R$, where $W_R=\sum_j\ell^j\sup|\partial^jR|$ over the box, and $|v|\le\half$ for small $a'$. For $|\tau|\le2\theta\ell$ only the part of the box with $|\tau|\le2\theta\ell$ matters. $R$ is a combination of second derivatives of $q$ and of products of two first derivatives, and $|\partial q|\le C/\ell$; hence $W_R\le CD/\ell$, if $D$ is formed with enough derivatives. In the window $|\tau|\le\half\theta L$, and $dw=\int_0^\tau\partial_\tau dw\,d\tau'$, so $|dw|\le\half\theta L\cdot CD/\ell\le C\theta D$. By (H3) $R=O(|\xi|^{-3-\nu})$, by interpolation the derivatives of $R$ decay with one more power each up to a small loss, so $v=O(1/|\xi|)$. The bounds for $h$ follow. (C4) refers to $\tau=0$, where $h=g$.
+\end{proof}
+Here and below we take $m$ in \eqref{D} larger by a fixed number than the number of derivatives that \PM{} needs, and we use that balls of other radii in the definition of $D$ change $\cG$ only by a bounded factor \Pn{Section 2.2}. The function $D$ of $h$ and $y$ is then at most $C$ times that of $g$ and $y$.
+\begin{lemma}\label{ids}
+Let $w>0$, $h=w^2g$, $V_w=w^{-1}\Box_gw$, $\ms\ge0$ and $\phi=w\varphi$. For all functions
+\begin{gather}
+(\Box_g-\ms^2-V_w)\,\phi=w^3\,(\Box_h-w^{-2}\ms^2)\,\varphi,\label{i1}\\
+\Tz[\phi;g,\ms]=w^2\,\Tz[\varphi;h,\ms/w]+\Qt[w,\varphi^2],\label{i2}\\
+\Qt_{ab}[w,p]=\tfrac14\bigl(\partial_aw^2\,\partial_bp+\partial_ap\,\partial_bw^2-g_{ab}\,g(dw^2,dp)\bigr)+p\,\bigl(\partial_aw\,\partial_bw-\half g_{ab}|dw|^2\bigr),\notag\\
+\nabla^a\Qt_{ab}[w,p]=\half V_w\,\partial_b(w^2p)+\half w^3\,(\partial_bw)\,\Box_hp,\label{i3}\\
+\nabla^a(w^2S_{ab})=w^4\,\nabla_h^aS_{ab}+w^3\,(\partial_bw)\,\tr_hS\quad\text{for symmetric }S,\label{i4}\\
+\tr_h\Tz[\varphi;h,\mathsf M]+\half\Box_h\varphi^2=-\mathsf M^2\varphi^2+\varphi\,(\Box_h-\mathsf M^2)\varphi .\label{i5}
+\end{gather}
+\end{lemma}
+These are short calculations. They are checked in exact arithmetic for a random metric (Section~\ref{sec:rem}). By \eqref{i1} with $\Box_gw=\xi Rw$: \emph{if $\phi$ has the coupling $\xi$ on $g$, then $\varphi=\phi/w$ is minimally coupled on $h$, for every $\xi$}, massless if $\phi$ is massless and with the variable mass $\ms/w$ in general.
+
+\subsection{The quantum version}
+Let $(g,w)$ be any smooth metric and function $w>0$, and let $\phi$ be a quantum field with $\Box_g\phi=(\ms^2+V_w)\phi$. With Lemma~\ref{ward} for $V=V_w$ and with the normalisation $(L)$ we define
+\begin{equation}\label{Tdef}
+\Th_{ab}:=w^{-2}\Bigl(\av{\Tz_{ab}}^{(L)}-\Qt_{ab}\bigl[w,w^{-2}\Phi^{(L)}\bigr]\Bigr).
+\end{equation}
+\begin{lemma}\label{Tl}
+The difference of $\Th$ for two states is the difference of the minimal tensor of $\varphi=\phi/w$ on $h$ with the mass $\ms/w$. For all $(g,w)$
+\begin{equation}\label{divT}
+\nabla_h^a\Th_{ab}=-w^{-1}(\partial_bw)\,\tf,\qquad\tf:=\tr_h\Th+\half\Box_h\bigl(w^{-2}\Phi^{(L)}\bigr) .
+\end{equation}
+\end{lemma}
+\begin{proof}
+The first statement is \eqref{i2} for the smooth difference of two two-point functions. For the second, \eqref{wa} and \eqref{i3} with $p=w^{-2}\Phi^{(L)}$ give $\nabla^a(w^2\Th_{ab})=-\half w^3(\partial_bw)\Box_hp$. Compare with \eqref{i4}.
+\end{proof}
+Now let $w$ be the function of Lemma~\ref{w} and let $\Th_j$ belong to the coupled fields. Because all of them have the same $\xi$, $\sum_j\Phi_j=(1-F)/8\pi G\xi$. So \eqref{Tcirc} becomes the exact identity
+\begin{equation}\label{split}
+T^\circ=T^\q+w^2\sum_j\Th_j+\Qt[w,p_F],\qquad p_F=\frac{w^{-2}\,(1-F)}{8\pi G\,\xi},
+\end{equation}
+where $T^\q$ is the sum of the terms of the other fields and of $\hbar c_3(L)I+\hbar c_4(L)J$. In the third term no state appears any more.
+\begin{lemma}\label{Ql}
+$|\Fl[\Qt[w,p_F]]|\le\dfrac{c_0}{4G}\,\cE+C\,\dfrac{\theta^2}G\,\cG .$
+\end{lemma}
+\begin{proof}
+In the window $|dw|\le C|\xi|\theta D$, where the factor $|\xi|$ comes from the equation for $w$. Also $|p_F|\le C/G|\xi|$ and $|dp_F|\le C(|dF|+|dw|)/G|\xi|$. So $|\Qt|\le\frac CG\,(\theta D\,|dF|+\theta^2D^2)$. Use $\theta D|dF|\le\epsilon|dF|^2+\theta^2D^2/4\epsilon$ with a small number $\epsilon$; the slices have comparable metrics in the coordinates $\xi$ and $x$.
+\end{proof}
+
+\subsection{Fluxes and an auxiliary past}\label{sec:past}
+Let $\Fl_h[S]=\int\eta_Ldt\int S(n_h,\Yt)\,\dv_h$ be the flux \eqref{flux} for the metric $h$. As in Lemma~\ref{fl}, $\Fl[w^2S]=\Fl_h[S]$. By \eqref{mass}, \eqref{split} and Lemma~\ref{Ql}
+\begin{equation}\label{sum}
+M\ \ge\ \frac{3c_0}{4G}\,\cE-C\,\frac{\theta^2}G\,\cG+m_\cl+\Fl[T^\q]+\sum_j\Fl_h[\Th_j] .
+\end{equation}
+In \PM{} the metric $g$ is replaced, for $\tau<0$, by a metric $g'$ that is equal to $g$ for $|\tau|\le\theta\ell$ and flat for $\tau\le-8\theta\rh$. Each part of the metric is switched off on its own scale $r(x)=\max(\ell,|\tau|/\theta)$. $\Yh$ is a vector field that is equal to $\partial_\tau$ in the flat past, $\cA=\int_{-\infty}^t\eta_L$, and $\bb$ is the vector field called $w$ in \Pn{(3.1)}; it vanishes outside of the window. We use these objects for the metric $g'$, and also for the metric
+$$h'=w'^2g',\qquad w'=1+\zeta_1\Bigl(\frac\tau{\theta\ell}\Bigr)(w-1),$$
+with the cut-off $\zeta_1$ of \Pn{Section 2.1}: $\zeta_1(s)=1$ for $|s|\le1$ and $0$ for $|s|\ge2$. So $h'=h$ for $|\tau|\le\theta\ell$, and $h'=g'$ for $\tau\le-2\theta\ell$. Since $|\partial^\alpha(w'-1)|\le C_\theta\,\ell^{1-|\alpha|}D$, all bounds in \Pn{Sections 2 and 3} for the derivatives of $g'$ hold for $h'$, with $D$ added in the region $|\tau|\le2\theta\ell$.
+\begin{lemma}\label{ident}
+Let $S$ be a symmetric tensor on $\{\tau<\theta\ell\}$ that decays fast enough in space and is conserved in the flat past, where its energy is $E_\inn[S]$. For the metric $h'$, with the covariant derivative and $\dvol$ of $h'$,
+\begin{equation}\label{idn}
+\Fl_h[S]=E_\inn[S]+\iint Z^{ab}S_{ab}\,\dvol+\iint\bigl((\cA-1)\Yh+\bb\bigr)^b\,\nabla^aS_{ab}\,\dvol ,
+\end{equation}
+where $Z^{ab}=(\cA-1)\nabla^{(a}\Yh^{b)}+h'^{i(a}(\partial_i|_t\bb)^{b)}+\Gamma^{(ab)}{}_c\,\bb^c$ is formed with $h'$. The same holds for $g'$ and $\Fl$. On the part of the past with $|\tau|\sim d_i=2^i\theta L$ $Z$ and its derivatives are bounded as in \Pn{(3.3)}: $|\partial^\alpha Z_i|\le C_\theta d_i^{-|\alpha|}D_i$ with $\int D_i^2d^3\xi\le C_\theta\cG$.
+\end{lemma}
+\begin{proof}
+This is \Pn{Proposition 3.1} with $f=0$. Conservation was used there twice, in the divergences of $(1-\cA)S_{ab}\Yh^b$ and of $S_{ab}\bb^b$. The new terms are the ones shown.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{T1} for massless coupled fields}
+\emph{Step 1: the other fields.} \Pn{Theorem 4} with $b=0$ is applied to the minimally coupled scalar fields, the Dirac fields and the Maxwell fields on $g$. There the metric is assumed to satisfy (C2), that is, the slices are maximal for the metric itself, and the flux is formed with $Y=u^{-2}n$. Outside of the mass formula the proof uses of (C2) only the bounds for $t$ and for $y$, and that $Y$ is a positive multiple of the normal with bounds from above and below, compare the remark after \Mn{Theorem 1}. This holds for $\Yt$ and $g$, and also for $\Yt$ and $h$. The local tensors are estimated as in \Pn{Lemma 10.3}, where only $|I|+|J|\le Cr^{-3}\am_0$ is used. So
+$$\Fl[T^\q]\ \ge\ c_\theta\,E'_\q-C_\theta\,\hbar\,\Theta_*\,L^{-2}\,\cG,$$
+where $E'_\q$ is the part of $E_\q$ of these fields.
+
+\emph{Step 2: the coupled fields.} For $\ms=0$ $\varphi_j=\phi_j/w$ is a massless minimally coupled field on $h$, in a Hadamard state. Let $\av{\Tz[\varphi_j;h]}$ be its stress tensor, normalised at the length $L$ on $h$. By Lemma~\ref{w} \Pn{Theorem 4} applies to $h$. So
+$$\Fl_h\bigl[\av{\Tz[\varphi_j;h]}\bigr]\ \ge\ c_\theta\,E_\inn(\varphi_j)-C_\theta\,\hbar\,L^{-2}\,\cG,$$
+where $E_\inn(\varphi_j)$, the contribution of the field to $E_\q$, is the energy of $\varphi_j$ in the past that \PM{} attaches to $h$.
+
+\emph{Step 3: a local difference.} By Lemma~\ref{Tl} the difference $\hbar S:=\Th_j-\av{\Tz[\varphi_j;h]}$ does not depend on the state. This is true for all $(g,w)$ with the potential $V_w$. The parametrix of $\phi$ on $g$ and $w(x)w(x')$ times the parametrix of $\varphi$ on $h$ belong to the same operator and differ by a smooth function that is built locally from $g$ and $w$. So $S$ is a local expression in the metric, $w$ and their derivatives, of dimension four, and it vanishes for $w=1$. Each of its terms contains a derivative of $w$, or the factor $\log w$ times a curvature term of dimension four. In the same way $\tf$ is $\hbar$ times a local expression $\tf_0$: for classical solutions with $\ms=0$ \eqref{i5} shows that $\tr_h\Tz+\half\Box_h\varphi^2=0$, so the state drops out. It vanishes for flat $h$ and constant $w$. Since $\av{\Tz[\varphi_j;h]}$ is conserved on $h$, \eqref{divT} gives $\nabla_h^aS_{ab}=-w^{-1}(\partial_bw)\,\tf_0$.
+
+We use these expressions for $(g',w')$. By the bounds for $g'$ and $w'$ for $-2\theta\ell\le\tau\le\theta\ell$
+$$|S|+|\tf_0|\le C_\theta\,\ell^{-3}D,\qquad|\nabla^aS_{ab}|\le C_\theta\,\ell^{-3}D^2,$$
+and $S=0$ for $\tau\le-2\theta\ell$, where $w'=1$. In \eqref{idn} $E_\inn[S]=0$, $|Z|\le C_\theta D$ and the time integrals have the length $C\ell$. So
+$$\bigl|\Fl_h[S]\bigr|\le C_\theta\int\ell\cdot\ell^{-3}D^2\,d^3\xi\le C_\theta\,L^{-2}\,\cG .$$
+
+\emph{Step 4: end.} \eqref{sum} and Steps 1 to 3 give
+$$M\ \ge\ \frac{3c_0}{4G}\,\cE-C\,\frac{\theta^2}G\,\cG-C_\theta\,\hbar\,\Theta_*L^{-2}\,\cG+m_\cl+c_\theta E_\q .$$
+Let $\cG\le\Lambda_1\cE$. First choose $\theta=\theta(\Lambda,\Lambda_1)$ so small that $C\theta^2\Lambda_1\le\frac18c_0$ and that \PM{} applies to $g$ and to $h$. Then choose $C'$ so large that $C_\theta\Theta_*\lP^2\Lambda_1L^{-2}\le\frac18c_0$. This is the inequality of the theorem.
+
+Let $M=0$. Then $\cE=0$, hence $\cG=0$, $D=0$, and $q$ is constant on $\{|\tau|\le2\theta\ell\}$, so $q=0$ there. Therefore $R=0$ and $w=1$, the metrics $g'$ and $h'$ are flat, and $E_\q=0$ means that every field is in the vacuum, as in \PM. $m_\cl=0$ gives $T^\cl=0$ on the slices of the window by the dominant energy condition, and by conservation on $\{|\tau|\le\theta\ell\}$. \hfill$\qed$
+
+\smallskip
+All infinite integrals are understood as in \PM, with a cut-off in space that is removed at the end. The terms with $\Qt$ and $S$ converge absolutely: $|dw||dF|$ and $|dw|^2$ are $O(|\xi|^{-4})$ up to a small loss, and $|S|=O(|\xi|^{-5+\nu'})$ with a small $\nu'$.
+
+\begin{remark}[Several couplings with this method]\label{several}
+Let there be groups of massless fields with the couplings $\xi^{(1)},\dots,\xi^{(p)}\ne0$, and let $F_k=1-8\pi G\,\xi^{(k)}\sum\Phi_i$ with the sum over the group $k$. Use one function $w_k$ for each group. Then \eqref{split} contains the terms $\Qt[w_k,w_k^{-2}(1-F_k)/8\pi G\xi^{(k)}]$. If $|F_k|\le\Lambda_0$ and
+$$\int\eta_L\,dt\int\sum_k\bigl(|\partial F_k|^2+|\nt(F_k)|^2\bigr)d^3x\le\Lambda_1\,\cE ,$$
+that is, if the gradients of the different groups do not cancel each other in $F$, then these terms are at most $\frac CG(\theta\Lambda_1+\theta^2\Lambda_1)\,p\,\cE$, and the theorem follows as before, with constants that depend on $p$. So (H5) can be replaced by this condition.
+\end{remark}
+
+\section{Different couplings}\label{sec:two}
+We prove Theorem~\ref{T2}. $\theta=\theta(\Lambda)$ is now fixed as in \PM, small enough for all lemmas below, and constants may depend on it. For later use we treat one scalar field with
+$$\Box_g\phi=(\ms^2+V)\phi,\qquad V=\xi R+\Vi,$$
+where $\Vi$ is a smooth function on space-time; $\Vi=0$ in Theorem~\ref{T2}. $W$ is formed with $V$ as in \eqref{W}, $W^\Vi$ with $\Vi$, and we assume (H5) for $W$. Since $R$ contains two derivatives of the metric,
+\begin{equation}\label{WD}
+W\le C\,D/\ell+W^\Vi .
+\end{equation}
+Let $\vp=(|k|^2+\ms^2)^{1/2}$, and let $\cV=\int(1+\log(\ell/L))^3\,(W^\Vi)^2\,d^3\xi$.
+\begin{proposition}\label{main}
+For a field in a Hadamard state of finite energy, with $\Phi$ and $\Tz$ normalised at the length $L$,
+$$\Fl\bigl[\av{\Tz}^{(L)}\bigr]\ \ge\ c\,E_\inn-C\,\hbar\,\min\bigl(1,(\ms L)^{-2}\bigr)\bigl(L^{-2}\cG+\cV\bigr).$$
+\end{proposition}
+Here no field equation for $g$ and no property of $F$ is used apart from the bounds for $y$. With \eqref{mass}, Step 1 of Section~\ref{sec:one} for the other fields and the local tensors, and Proposition~\ref{main} with $\Vi=0$ for each coupled field, Theorem~\ref{T2}(a) follows. (b) follows from (a) as in Section~\ref{sec:one}, Step 4. The rest of this section is the proof of the proposition. We put $\hbar=1$.
+
+\subsection{What (H5) gives}
+If $W^\flat$ is formed with balls of the radius $\frac18\ell$, then $W^\flat(\xi)\le C\,W(\xi')$ for $|\xi'-\xi|\le\frac1{16}\ell(\xi)$. So $W^\flat$ is at most $C$ times the average of $W_0+\Lambda_V\rh^{-2}$ over this ball, and (H5) and $\ell\le2\rh$ give
+\begin{equation}\label{lW}
+\ell^2\,W^\flat\le C .
+\end{equation}
+The same holds for the largest value of $W^\flat$ in cells of a size below $\frac1{16}\ell$. From now on we write $W$ for $W^\flat$. For functions $f$ on $\R^3$ with $\partial f\in L^2$ that tend to $0$ at infinity
+\begin{equation}\label{hardy}
+\int W f^2\,d^3\xi\le C\int|\partial f|^2\,d^3\xi .
+\end{equation}
+For the part $\rh^{-2}$ this is Hardy's inequality. For $W_0$ the operator $W_0^{1/2}(-\Delta)^{-1}W_0^{1/2}$ is bounded by $\Lambda_V/4\pi$ by Schur's test with the function $W_0^{1/2}$.
+
+\subsection{The past and the identity}
+On $g'$ we use the potential $V'(\tau,\xi)=\zeta_1(\tau/\theta\ell)\,V(\tau,\xi)$ for $\tau<\theta\ell$. It is equal to $V$ where $g'=g$ is used, vanishes for $\tau\le-2\theta\ell$, and satisfies $|\partial^\alpha V'|\le CW\ell^{-|\alpha|}$. The potential is switched off quickly, within the time $\ell$. This costs $W$ and not less; it is harmless because $W$ itself is as small as a derivative of the metric by \eqref{WD}, or enters $\cV$. The state on $\{|\tau|<\theta\ell\}$ has a unique extension to a Hadamard state of the field with $\Box_{g'}\phi=(\ms^2+V')\phi$. $E_\inn$ is its energy in the flat past. By \eqref{wa}, which holds for $(g',V')$, and \eqref{idn} for $g'$
+\begin{equation}\label{idV}
+\Fl[\av{\Tz}]=E_\inn+\iint Z^{ab}\av{\Tz_{ab}}\,\dvol+\iint B^b\,\partial_b\Phi\,\dvol,\qquad B=\half V'\bigl((\cA-1)\Yh+\bb\bigr) .
+\end{equation}
+$B$ vanishes after the window and for $\tau\le-2\theta\ell$, and $|B|\le CW$. In the window a derivative in $\tau$ of $\cA$ or $\bb$ costs $C/L$, all other derivatives of $B$ cost $C/\ell$.
+
+\subsection{Classical energies}
+\begin{lemma}\label{cl}
+For classical solutions of finite energy the integrals of $\Tz(\nu,\nu)$ over the slices of the window and over the surfaces $\{\tau=s\theta\ell\}$, $|s|\le\half$, with the unit normals $\nu$, are comparable to $E_\inn$, and $c\,E_\inn\le\Fl[\Tz]\le C\,E_\inn$.
+\end{lemma}
+\begin{proof}
+Below $\Sigma_*=\{\tau=-2\theta\ell\}$ there is no potential, and the proof of \Pn{Lemma 4.1} gives that the energy on $\Sigma_*$ is comparable to $E_\inn$. Join $\Sigma_*$ and the final surface $\{\tau=\tau_0(\xi)\}$ by $\tau=(1-s)\tau_0(\xi)-2s\theta\ell$, $0\le s\le1$, uniformly spacelike surfaces with a lapse of at most $C\theta\ell$, and let $e(s)$ be the integral of $\Tz(\nu,\nu)$ over them. Then
+$$|e'(s)|\le Ce+C\int\ell\,W\,|\phi|\,|d\phi|\,d^3\xi\le Ce+C\Bigl(\int\ell^2W^2\phi^2d^3\xi\Bigr)^{1/2}e^{1/2}\le C\,e ,$$
+because $\ell^2W^2\le CW$ by \eqref{lW} and by \eqref{hardy} for the restriction of $\phi$ to the surface. $\Tz$ obeys the dominant energy condition at each point, whatever the potential is, and $\Yt$ is a bounded positive multiple of the normal.
+\end{proof}
+Here (H5) is used: a wave longer than $W^{-1/2}$ in a well has more potential than gradient energy. As in \Pn{(4.1)} the lemma gives, with \Mn{Lemma 5.1},
+\begin{equation}\label{low}
+\begin{gathered}
+\av{{:}\Fl[\Tz]{:}}\ \ge\ c\,E_\inn-C\,\|K\|_*^2,\qquad\|K\|_*^2=\iint|K(k,p)|^2\,\vp_k^{-1}\,d^3k\,d^3p,\\
+K(k,p)=2\iint Z^{ab}\,\Tz_{ab}(\bar U_k,\bar U_p)\,\dvol+2\iint B^b\,\partial_b(\bar U_k\bar U_p)\,\dvol ,
+\end{gathered}
+\end{equation}
+where ${:}\cdot{:}$ means that the value in the state ``in'', the vacuum of the flat past, is subtracted. $U_k$ is the solution that is $(2\pi)^{-3/2}(2\vp)^{-1/2}e^{i(k\xi-\vp\tau)}$ in the flat past.
+
+\subsection{Modes}
+$S(x,k)$ is the phase of \Pn{Lemma 8.3} for $g'$ and the mass $\ms$; the potential does not occur in it. A \emph{symbol} is a function $A(x,k)$ with $|\partial_x^\alpha(\vp\partial_k)^bA|\le C\,r(x)^{-|\alpha|}$. Let $\delta(x)=r(x)\,W$, where $W$ is the largest value in a box of the size $\frac1{16}r$ around $x$ if $V'\ne0$ in the box, and $\delta=0$ if not. By \eqref{lW} $\delta\le C/r$.
+\begin{lemma}\label{modes}
+$U_k=\vp^{-1/2}e^{iS}A$ and $\partial_aU_k=\vp^{1/2}e^{iS}\bigl(B_a+(\delta/\vp)B^1_a\bigr)$ with symbols $A$, $B_a$, $B^1_a$, and $B^1_a=0$ for $\vp r\ge1$.
+\end{lemma}
+\begin{proof}
+For small $\theta$ the causal past of a point $x_*=(\tau_*,\xi_*)$ meets the support of $V'$ only where $\tau\ge-3\theta\ell(\xi_*)$, and not at all if $\tau_*\le-2\theta\ell(\xi_*)$ up to a small change of the numbers, since $|d\ell|\le1$. So the potential acts during the last stage only, which has the size $r_*=r(x_*)$, and all earlier stages are those of \PM.
+
+\emph{Without a potential} the statement for $\partial_aU_k$ is \Pn{Lemma 8.3(ii)}. For $U_k$ itself: if $\vp r\ge c$ use the asymptotic series there and integrate the bound for the derivative of the rest in time. If $\vp r\le c$, start at the time $-\theta s$ with $s$ comparable to $1/\vp$, where the first case holds, and integrate $|\partial_\tau U_k|\le C\vp^{1/2}$ over a time $C/\vp$: $|U_k|\le C\vp^{-1/2}$.
+
+\emph{With the potential} and $\vp r_*\ge c$ the transport equations are $2g'(dS,d\alpha_j)+(\Box S)\alpha_j=i(\Box-V')\alpha_{j-1}$. Here $V'$ is smooth on the scale $r$ and $r^2V'=O(1)$, so every step gains a factor $1/\vp r$, and the rest satisfies an equation with bounded coefficients on the scale $r$. If $\vp r_*\le c$, write $U_k=U^0+U^1$ in the last stage, where $U^0$ is the solution without the potential with the same data at the beginning of the stage. Then $\Box U^1=(\ms^2+V')U^1+V'U^0$ with zero data. In units of $r_*$ all coefficients are smooth and bounded, so $|\partial^\alpha U^1|\le Cr^{-|\alpha|}\,r^2W\,\vp^{-1/2}$. The derivatives $(\vp\partial_k)^b$ of $e^{-iS(x_*)}U_k$ satisfy the same kind of equation.
+\end{proof}
+
+\subsection{The pair part}
+\begin{proposition}\label{pair}
+$\|K\|_*^2\le C\,\min\bigl(1,(\ms L)^{-2}\bigr)\,(L^{-2}\cG+\cV)$.
+\end{proposition}
+\begin{proof}
+As in \Pn{Proposition 6.1} we decompose the past into layers $|\tau|\sim d=d_i=2^i\theta L$, for $i=0$ $|\tau|\le2d_0$, and each layer into cells of the size $\epsilon_0d$. Cells in which $V'$ or $B$ do not vanish have $d\le C\ell$. All functions vary on scales of at least $cd$ in these cells. Let $A_c$ be the largest value in the cell of the function $D_i$ in Lemma~\ref{ident}, plus that of $D$ if $\ell\ge cd$, and let $W_c$, $\delta_c$ be the largest values of $W$ and $\delta$. By Lemma~\ref{modes} the part $K_c$ of $K$ that belongs to the cell is an integral over the cell with the phase $-(S(x,k)+S(x,p))$ and an amplitude that is a sum of symbols times
+\begin{equation}\label{amp}
+(\vp_k\vp_p)^{1/2}\Bigl\{A_c\Bigl(1+\frac{\delta_c}{\vp_k}\Bigr)\Bigl(1+\frac{\delta_c}{\vp_p}\Bigr)+W_c\Bigl[\frac1{\vp_k}\Bigl(1+\frac{\delta_c}{\vp_p}\Bigr)+\frac1{\vp_p}\Bigl(1+\frac{\delta_c}{\vp_k}\Bigr)\Bigr]\Bigr\} .
+\end{equation}
+
+\emph{One cell.} $dS(k)$ and $dS(p)$ lie in the same half of the light cone, and partial integration along the normal gives a factor $(1+d(\vp_k+\vp_p))^{-M}$. In $|K_c|^2\vp_k^{-1}$ the worst powers at small momenta are $\vp_k^{-2}$ and $\vp_p^{-1}$. Both are integrable in three dimensions, uniformly in $\ms$. Since $d\,\delta_c\le C$,
+$$\|K_c\|_*^2\le C\,(A_c^2\,d+W_c^2\,d^3)\,(1+\ms d)^{-4}.$$
+
+\emph{Two cells} at a distance $z\ge Cd$. By \Pn{Lemma 8.3(i)} and partial integration in dyadic shells, as in \Mn{Lemma 6.2}, an integral of $\vp^s$ times symbols against $e^{-i(S(x,k)-S(x',k))}$ is at most $Cz^{-3-s}$ for $s>-3$. Here the powers are $s\ge-2$ for $k$ and $s\ge-1$ for $p$. Every factor $1/\vp$ in \eqref{amp} costs one power of $z$. Let $N_0\in\{0,\dots,4\}$ be the number of these factors in the pair of cells. Then the terms with $A_c$ and the terms with $W_c$ contribute to $(K_c,K_{c'})_*$ at most
+\begin{align*}
+&C\,A_cA_{c'}\,d\,(d/z)^{7-N_0}\,(d\delta_c)^{\alpha}(d\delta_{c'})^{\alpha'},&&\alpha+\alpha'=N_0,\ \alpha,\alpha'\le2,\\
+&C\,W_cW_{c'}\,d^3\,(d/z)^{7-N_0}\,(d\delta_c)^{\alpha}(d\delta_{c'})^{\alpha'},&&\alpha+\alpha'=N_0-2,\ \alpha,\alpha'\le1,
+\end{align*}
+and the mixed terms are of the same kind. For $N_0\le3$ the sum of $(d/z)^{7-N_0}$ over a lattice of cells is bounded. For $N_0=4$ one has $(d/z)^3$, whose sum contains the logarithm of the size of the system. In this case both $\delta_c$ and $\delta_{c'}$ occur, and we claim
+\begin{equation}\label{log}
+\sum_{c'}(d/z)^3\,(d\delta_c)\,(d\delta_{c'})\le C .
+\end{equation}
+Let $\ell$, $\ell'$, $\rh'$ be the values at $c$ and $c'$; $\delta\le C\ell W$.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item $\ell'\ge2z$. Then $\ell\ge z$, $\ell\le\frac32\ell'$ and $\delta_c,\delta_{c'}\le C/\ell$. These cells contribute at most $C(d/\ell)^2(1+\log(\ell/d))\le C$.
+\item $\ell'\le2z$, the part $W_0$ of the bound for $W$, averaged over the cell $c'$. Since $d\delta_c\le C$ and $d\le z$, the terms are at most $C(d/z)^3\,d\,z\,W_{0}\le C\,d^3\,W_{0}/z$, and their sum is at most $C\int W_0(\xi')|\xi_c-\xi'|^{-1}d^3\xi'\le C$.
+\item $\ell'\le2z$, the part $\rh^{-2}$. Now $d\delta_{c'}\le Cd\ell'\rh'^{-2}\le Cd/\rh'$. If $\rh'\ge\half z$, the sum is at most $C\sum(d/z)^4\le C$. If $\rh'\le\half z$, then $z$ is comparable to $\rh(\xi_c)=:z_c$, and the sum over these cells is at most $C(d/z_c)^3\sum_{\rh'\le2z_c}d/\rh'\le C(d/z_c)^3(z_c/d)^2\le C$.
+\end{itemize}
+By Schur's test, and Schwarz' inequality for the boundedly many cells that are close to a given one, the layer $i$ contributes with \eqref{WD}
+$$\|K_i\|_*^2\le C\sum_c(A_c^2\,d_i+W_c^2\,d_i^3)\le C\,d_i^{-2}\,\cG+C\int_{\ell\ge cd_i}(W^\Vi)^2\,d^3\xi ,$$
+since $\int_{\ell\ge cd_i}\ell^{-2}D^2\le Cd_i^{-2}\cG$. The norms add up. $\sum_id_i^{-1}\le C/L$, and
+$$\sum_i\Bigl(\int_{\ell\ge c2^iL}(W^\Vi)^2\Bigr)^{1/2}\le C\Bigl(\sum_i(1+i)^2\int_{\ell\ge c2^iL}(W^\Vi)^2\Bigr)^{1/2}\le C\,\cV^{1/2} .$$
+For $\ms L\ge1$ all estimates have a factor $(1+\ms d)^{-4}$, for two cells $(1+\ms z)^{-4}$ from the shells with $\vp\ge\ms$.
+\end{proof}
+
+\subsection{The vacuum part}
+For a point $x_0=(\tau_0,\xi_0)$ of $\{\tau<\theta\ell\}$ let $r_0=r(x_0)$, and let $\am_j(x_0)$, $s_j=2^{j+2}r_0$ be as in \Pn{Proposition 7.1}: $\am_j$ bounds the scaled derivatives of $g'$ on the scale $s_j$ in the past of $x_0$.
+\begin{proposition}\label{vac}
+Let $V'$ be a smooth function on $\{\tau<\theta\ell\}$ that vanishes for $\tau\le-2\theta\ell$, with $|\partial^\alpha V'|\le C_\alpha W_*(\xi)\,\ell^{-|\alpha|}$ and $\ell^2W_*\le C$. Let $w_0=\ell W_*$ at $\xi_0$ if $\tau_0>-2\theta\ell$, and $w_0=0$ if not. In the state ``in'' of the field on $g'$ with the potential $V'$, normalised at the length $L$,
+\begin{align*}
+|\av{\Tz_{ab}}^{(L)}_\inn|&\le C\min\bigl(1,(\ms L)^{-2}\bigr)\Bigl(1+\log\frac{r_0}L\Bigr)r_0^{-3}\Bigl(\sum_j2^{-j}\am_j+w_0\Bigr),\\
+|\partial^\alpha\Phi^{(L)}_\inn|&\le C\min\bigl(1,(\ms L)^{-2}\bigr)\Bigl(1+\log\frac{r_0}L\Bigr)r_0^{-1-|\alpha|}\Bigl(\sum_j2^{-j}\am_j+w_0\Bigr),\qquad|\alpha|\le2 .
+\end{align*}
+\end{proposition}
+(H5) is not used here.
+\begin{proof}
+\emph{One scale.} \Mn{Proposition 8.1} and its extension to masses in \Pn{Section 10.2} concern metrics $\eta+h_0$, $\eta$ the flat metric, with $h_0$ in a convex set $\mathcal H$ of deviations of size and duration one. They hold for pairs $(h_0,V_0)$, $V_0=r_0^2V'$ in a convex set of smooth functions with support in the same box and bounded derivatives, which contains $0$. The operators $\Box-V_0$ are normally hyperbolic, the light cones and the phases do not change, the amplitudes and the Hadamard coefficients depend smoothly on $(h_0,V_0)$, and $\Tz$, $\Phi$ and the derivatives of $\Phi$ vanish at $(0,0)$. So the two compactness steps give the bound $C(\|h_0\|+\|V_0\|)$ with finitely many derivatives, in units of $r_0$, where $\|V_0\|\le Cr_0w_0$. For masses use the fifth coordinate as there, with the operator $\Box_{g'}+\partial_5^2-V'$; the subtractions for large masses are those of Section~\ref{sec:ren}. If $\ms L\ge1$, the result is $(\ms r_0)^{-2}\le(\ms L)^{-2}$ times this bound. If $\ms L\le1$, the pair $(L)$ differs from one with bounds of order one by local terms that are at least linear in $(h_0,V_0)$, with the factor $\log(r_0/L)$ for $\ms r_0\le1$ and $\log(1/\ms L)\le\log(r_0/L)$ for $\ms r_0\ge1$.
+
+\emph{All scales.} As in \Pn{(7.2)} let $\mathcal W_j$ be the local vacuum that belongs to the metric at the time $-\theta s_j$ frozen in the past, now with the potential $V'$, and $\mathsf D_j=\mathcal W_{j+1}-\mathcal W_j$. The potential acts in the last stage only. So on its own scale $\mathsf D_j$ satisfies \Pn{(7.3)} and \Pn{(10.4)}, in particular $|\mathsf D_j|\le Cs_j^{-1}\am_j$ without a derivative. It is transported to the last stage as there; $\mathsf D_j$ itself is found by integration of its time derivative, which costs $\theta s_j\cdot s_j^{-2}\am_j$. In the last stage the potential can turn a constant into a function with derivatives. As in Lemma~\ref{modes} each first derivative of $\mathsf D_j$ in one variable costs $C(s_j^{-1}+r_0W_*)\le C/r_0$, and each further one $C/r_0$. Hence
+$$|\partial\partial'\mathsf D_j(x_0,x_0)|\le C\,s_j^{-1}\am_j\,r_0^{-2}\le C\,r_0^{-3}\,2^{-j}\am_j,\qquad|\partial^\alpha[\mathsf D_j]|\le C\,r_0^{-1-|\alpha|}\,2^{-j}\am_j .$$
+For masses with $\ms s_j\ge1$ there is a factor $(1+\ms s_j)^{-N}$. Sum over $j$; the first term of the sum is the one-scale estimate.
+\end{proof}
+\begin{lemma}\label{vin}
+$|\Fl[\av{\Tz}^{(L)}_\inn]|\le C\min\bigl(1,(\ms L)^{-2}\bigr)(L^{-2}\cG+\cV)$.
+\end{lemma}
+\begin{proof}
+Use \eqref{idV} with $E_\inn=0$ and Proposition~\ref{vac} with $W_*=W$, $w_0\le C(D+\ell W^\Vi)$. The first integral without $W^\Vi$ is \Pn{Lemma 10.3}, with $2^{-j}$ in place of $2^{-2j}$, which is enough. The part with $W^\Vi$ is at most
+$$C\sum_id_i\int_{\ell\ge cd_i}D_i\,\ell^{-2}\Bigl(1+\log\frac\ell L\Bigr)W^\Vi\,d^3\xi\le C\sum_id_i^{-1}\,\cG^{1/2}\,\cV^{1/2}\le C\,(L^{-2}\cG+\cV).$$
+In the second integral $|B|\le C(D/\ell+W^\Vi)$ for a time $C\ell$, and with $|\partial\Phi|$ it is at most
+$$C\int\Bigl(\frac D\ell+W^\Vi\Bigr)\,\ell^{-1}\Bigl(1+\log\frac\ell L\Bigr)\Bigl(\sum_j2^{-j}\am_j+D+\ell W^\Vi\Bigr)d^3\xi ,$$
+where $\am_j$ stands for the supremum over the times in question. By Schwarz' inequality, $\ell\ge L$ and the bounds for $\int\am_j^2$ in \Pn{Proposition 7.1}, applied in the shells $\ell\sim2^iL$, this has the same bound.
+\end{proof}
+
+\subsection{Infinite space, and the end of the proof}\label{sec:inf2}
+As in \Pn{Section 11.1} a cut-off $\mathsf c(\xi/\varrho)$ is put under the integrals, and $\varrho\to\infty$. We list what is new. The function that averages the energy in the flat past there is equal to $1$ on the support of $V'$.
+
+\emph{Diagonal part.} The terms with $\mathsf cB$ are bounded by $C\int\!\!\int|B||\phi||d\phi|\le C\,E_\inn$, uniformly in $\varrho$, by \eqref{hardy}. Packets with amplitudes in $C_c^\infty$, away from $k=0$ if $\ms=0$, decrease faster than every power of $1/|\xi|$ for $|\tau|\le20\theta|\xi|$, so the diagonal parts converge. \emph{Pair part.} The norm of the part with $(1-\mathsf c)B$ tends to zero by the proof of Proposition~\ref{pair}, because $\cG$ and $\cV$ are finite. In the shell $\varrho\le|\xi|\le2\varrho$ \Mn{Section 9} replaces a part of $Z$ by its primitive in time and uses the conservation of the tensor. With \eqref{wa} this now gives a further term like $B$, with a weight of the size $V'\,O(1)$ for $|\tau|\le2\theta\ell$. By \eqref{lW} $W=O(\varrho^{-2})$ there. So its norm squared is at most $C\varrho^3\varrho^{-4}$ in one layer, there are at most $C(1+\log(\varrho/L))$ layers, and the sum of the norms is at most $C\varrho^{-1/2}(1+\log(\varrho/L))\to0$. \eqref{log} holds with these cells, since $\delta=O(1/\varrho)$. Whether a state has finite energy does not depend on the choice of the past: the proof of \Mn{Lemma 7.2} applies with Lemmas~\ref{cl} and~\ref{modes}.
+
+So $\Fl[\av{\Tz}]=\Fl[\av{\Tz}_\inn]+\av{{:}\Fl[\Tz]{:}}$, and \eqref{low}, Proposition~\ref{pair} and Lemma~\ref{vin} prove Proposition~\ref{main}, where a factor $\hbar$ has to be restored in the errors. This also completes the proof of Theorem~\ref{T2}. \hfill$\qed$
+
+\section{One common coupling: fields with masses}\label{sec:mass}
+We complete the proof of Theorem~\ref{T1}. Let a coupled field have the mass $\ms>0$. Everything in Section~\ref{sec:one} up to \eqref{sum} was written for all masses, with the same function $w$ for all of them. In place of Steps 2 and 3 we show
+\begin{equation}\label{mgoal}
+\Fl_h[\Th]\ \ge\ c_\theta\,E_\inn-C_\theta\,\hbar\min\bigl(1,(\ms L)^{-2}\bigr)\,L^{-2}\,\cG .
+\end{equation}
+Then Step 4 proves the theorem. Constants may now depend on $\theta$, which is chosen in Step 4 and small enough for the lemmas of \PM. The potential of Section~\ref{sec:two} is replaced by a variable mass, and this is harmless. (For $\ms=0$ the argument gives a second proof that does not use \Pn{Theorem 4} for $h$.)
+
+\emph{The past.} Take $g'$, $w'$ and $h'=w'^2g'$ from Section~\ref{sec:past}, and on $g'$ the potential $V'=V_{w'}=w'^{-1}\Box_{g'}w'$. It is $\xi R$ for $|\tau|\le\theta\ell$ and $0$ for $\tau\le-2\theta\ell$, and $|\partial^\alpha V'|\le C\ell^{-1-|\alpha|}D$. The state of $\phi$ extends to $(g',V')$. $\varphi=\phi/w'$ satisfies $\Box_{h'}\varphi=\mathsf M^2\varphi$ with $\mathsf M=\ms/w'$, and in the flat past $\varphi=\phi$. $E_\inn$ is the energy there. By Lemma~\ref{Tl}, which holds for $(g',w')$, and Lemma~\ref{ident}
+\begin{equation}\label{idm}
+\Fl_h[\Th]=E_\inn+\iint Z^{ab}\Th_{ab}\,\dvol-\iint\mathsf z\,\tf\,\dvol,\qquad\mathsf z=\bigl((\cA-1)\Yh+\bb\bigr)^b\,w'^{-1}\partial_bw' .
+\end{equation}
+$\mathsf z$ vanishes for $\tau\le-2\theta\ell$ and after the window, $|\mathsf z|\le CD$, and its derivatives have the bounds of $Z$. For the difference of two states and for classical solutions $\tf=-\mathsf M^2\varphi^2$ by \eqref{i5}, and $\Th$ is the minimal tensor of $\varphi$ with the mass $\mathsf M$.
+
+\emph{Classical energies.} The minimal tensor obeys the dominant energy condition at each point, and by \eqref{divT} its divergence is at most $C|dw'|\,\Th(\nu,\nu)$. In the proof of \Pn{Lemma 4.1} replace $|\partial q'|$ in the function $\Psi$ by the sum of the first derivatives of $h'$ and of $w'$. The derivatives of $w'$ are $O(1/\ell)$ for a time $C\ell$ only, so $\Psi$ remains bounded, and for a large constant $C_2$ the additional term is absorbed. So $c\,E_\inn\le\Fl_h[\Th]\le C\,E_\inn$ for classical solutions. Neither a Hardy inequality nor (H5) is needed. As before
+$$\av{{:}\Fl_h[\Th]{:}}\ge cE_\inn-C\|K\|_*^2,\qquad K(k,p)=2\iint\bigl(Z^{ab}\Th_{ab}(\bar\varphi_k,\bar\varphi_p)+\mathsf z\,\mathsf M^2\bar\varphi_k\bar\varphi_p\bigr)\dvol ,$$
+where $\varphi_k=U_k/w'$.
+
+\emph{Modes.} The equation for the phase is conformally invariant: $h'(dS,dS)=-\mathsf M^2$ is the same as $g'(dS,dS)=-\ms^2$. So $S$ is the phase of \Pn{Lemma 8.3} for $g'$ and the constant mass $\ms$, with all its properties. In the frame of the slices for $h'$ the functions $u=(e_0\varphi,e_a\varphi,\mathsf M\varphi)$ satisfy a system
+$$\partial_\tau u=A^j(q')\,\partial_ju+\ms\,M_0(q')\,u+B_1\,u$$
+as in \Pn{(8.2)}. The matrices $A^j$ and $\ms M_0$ are exactly those of $g'$ and the constant mass $\ms$, because the lapse of $h'$ is $w'$ times that of $g'$, while the frame vectors and $\mathsf M$ contain the factor $w'^{-1}$. Only $B_1$ changes. It is linear in the first derivatives of $q'$ and of $w'$; for example the derivative of $\mathsf M$ in $e_0(\mathsf M\varphi)=\mathsf M\,e_0\varphi-(e_0\log w')\,\mathsf M\varphi$ belongs to it. We claim that
+\begin{equation}\label{mm}
+\partial_a\varphi_k\ \text{ and }\ \mathsf M\varphi_k\ \text{ are }\ \vp^{1/2}e^{iS}\ \text{times symbols}.
+\end{equation}
+The proof of \Pn{Lemma 8.3(ii)} applies, because it uses of $B_1$ only that $B_1$ and its derivatives are bounded by derivatives of the metric. Here $D$ is added to these bounds for $|\tau|\le2\theta\ell$. This changes neither the statement on their squares, since $\int D^2d^3\xi=\cG$, nor the bounded sums over scales, since $w'$ varies on boundedly many scales only. In contrast to Lemma~\ref{modes} there is no term with $\delta/\vp$.
+
+\emph{Pair part.} By \eqref{mm} the amplitude of $K$ is $(\vp_k\vp_p)^{1/2}$ times symbols, with the weights $Z$ and $\mathsf z$, which have the bounds \Pn{(3.3)}. So the proof of \Pn{Proposition 8.4} gives $\|K\|_*^2\le CL^{-2}\cG\,(1+\ms L)^{-4}$.
+
+\emph{Vacuum part.} Proposition~\ref{vac} applies to $(g',V')$ with $W_*=D/\ell$ and $w_0\le CD$. By \eqref{Tdef} and \eqref{divT}
+$$|\Th_\inn|+|\tf_\inn|\le C\bigl(|\av{\Tz}_\inn|+|\Phi_\inn|\,(|dw'|^2+|\partial^2w'|)+|\partial\Phi_\inn||dw'|+|\partial^2\Phi_\inn|\bigr),$$
+and the derivatives of $w'$ of the order $|\alpha|$ are $O(\ell^{-|\alpha|})$. So both are at most $C\min(1,(\ms L)^{-2})(1+\log\frac{r_0}L)\,r_0^{-3}(\sum_j2^{-j}\am_j+w_0)$, where the terms with $w'$ occur for $|\tau|\le2\theta\ell$ only. With \eqref{idm} and $E_\inn=0$ the estimate of \Pn{Lemma 10.3} gives $|\Fl_h[\Th_\inn]|\le C\hbar\min(1,(\ms L)^{-2})L^{-2}\cG$.
+
+\emph{Infinite space.} In the shell $\varrho\le|\xi|\le2\varrho$ the derivatives of $w'$ are $O(\varrho^{-2+\nu'})$, and the additional terms are treated like the terms with $y'$ in \Pn{Section 11.1}. That a state has finite energy does not depend on the past follows from \eqref{mm} as in \Mn{Lemma 7.2}. This proves \eqref{mgoal} and Theorem~\ref{T1}. \hfill$\qed$
+
+\section{Large $N$}\label{sec:N}
+Let $N$ real fields $\phi_j$ have the interaction energy $\frac{\lambda}{4N}(\sum\phi_j^2)^2$, the mass $\ms$ and the coupling $\xi$. In the leading order for $N\to\infty$ with $GN$ fixed, $\sum\phi_j^2$ is replaced by its expectation value. With $\Phi=\frac1N\sum\av{\phi_j^2}$ the equations are
+\begin{equation}\label{Neq}
+\begin{gathered}
+\Box\phi_j=(\ms^2+V)\,\phi_j,\qquad V=\xi R+\lambda\Phi,\\
+G_{ab}=8\pi G\Bigl[T^\cl_{ab}+T'_{ab}+\sum_j\av{\Tz_{ab}}_j+\xi N\,(g_{ab}\Box-\nabla_a\nabla_b+G_{ab})\,\Phi-\frac{\lambda N}4\,g_{ab}\,\Phi^2\Bigr].
+\end{gathered}
+\end{equation}
+$T'$ contains the local tensors and the free fields that do not take part: minimally coupled scalar fields, Dirac and Maxwell fields. We take \eqref{Neq}, with $\Phi=\Phi^{(L)}$ and $\Tz$ normalised at the length $L$ and with numbers $\lambda=\lambda(L)$, $\xi=\xi(L)$, as the definition of the model. In words: $N$ linear fields in a potential that they produce together. Nothing is claimed for finite $N$, and we do not discuss in which sense \eqref{Neq} is the limit of a quantum theory.
+
+The right side of \eqref{Neq} is conserved by \eqref{wa}, because $\sum_j\half\lambda\Phi\,\partial_b\Phi=\partial_b(\frac{\lambda N}4\Phi^2)$. The model does not depend on the choice of $L$. If $L$ is changed, $\Phi$ becomes $\Phi+k(V-\frac16R)$ with a number $k$ proportional to $\hbar$ times the logarithm of the quotient of the two lengths (for $\ms>0$ of the two values of $\min(L,1/\ms)$), and $V$ remains the same with
+$$\lambda'=\frac\lambda{1+k\lambda},\qquad\xi'=\frac{\xi+\frac16k\lambda}{1+k\lambda} .$$
+As a short calculation shows, the right side of \eqref{Neq} changes by multiples of $I_{ab}$ and $J_{ab}$ only, which belong to $c_3$ and $c_4$: the terms with $\Phi$ leave a multiple of $I_{ab}$, and the part of $\av{\Tz}$ that contains the metric only changes as for free fields. $\xi=\frac16$ is a fixed point. The coupling has a pole at short lengths, and Coleman, Jackiw and Politzer \cite{CJP} call the model inconsistent in four dimensions because of a tachyon. The following statement is about solutions whose smallest length $L$ is such that $\hbar\lambda(L)$ is small, far above the length of the pole.
+
+\smallskip\noindent\textbf{Hypotheses.} Let $\lambda=\lambda(L)\ge0$ and $F=1-8\pi G\,\xi N\Phi$, and let (H1), (H2), (H4) hold and (H3) for \eqref{Neq}. Let $W$ be formed with $V=\xi R+\lambda\Phi$, let (H5) hold for it, and let $W^\Vi$ and $\cV$ belong to $\Vi=\lambda\Phi$, as in Section~\ref{sec:two}. Ripples do not dominate, neither in the metric nor in $\Phi$:
+\begin{equation}\label{Nrip}
+\cG\le\Lambda_1\,\cE,\qquad\cV\le\Lambda_1\int\eta_L\,dt\int(\lambda\Phi)^2\,d^3x .
+\end{equation}
+For massless fields a tail $\Phi=O(|\xi|^{-2})$ is allowed.
+
+\smallskip\noindent\textbf{Corollary \ref{C2}, precise form.} \emph{There are $c>0$ and $C'$, dependent on $\Lambda$ only, such that $\hbar\lambda(L)\Lambda_1\le c$ and $L\ge C'(\Theta_*\Lambda_1)^{1/2}\lP$ imply
+$$M\ \ge\ \frac c{2G}\,\cE+m_\cl+\half E_\lambda+c\,E_\q\ \ge\ 0,\qquad E_\lambda=\int\eta_L\,dt\int\frac{\lambda N}4\,\Phi^2\,|g(n,\Yt)|\,\dv ,$$
+and $M=0$ only for flat space without quanta.} In $\Theta_*$ the $N$ fields count as $N$ fields.
+\begin{proof}
+Lemma~\ref{frame} holds with $-\frac{\lambda N}4\Phi^2g_{ab}$ added to $T^\cl$. The flux of this tensor is $E_\lambda\ge0$, because $g(n,\Yt)<0$. Proposition~\ref{main} for each of the $N$ fields and Step 1 of Section~\ref{sec:one} for the others give
+$$M\ \ge\ \frac{c_0}G\,\cE+m_\cl+E_\lambda+c\,E_\q-C\,\hbar\,\Theta_*L^{-2}\,\cG-C\,\hbar\,N\,\cV .$$
+Since $E_\lambda\ge c\,\frac N{4\lambda}\int\eta_Ldt\int(\lambda\Phi)^2d^3x$, the last term is at most $C\hbar\lambda\Lambda_1E_\lambda$. If $M=0$, then $\cE=E_\lambda=0$, so $\cG=\cV=0$. Hence $q=0$ and $V=0$ on $\{|\tau|\le2\theta\ell\}$, and $E_\q=0$ gives the vacuum.
+\end{proof}
+What pays for the quantum errors of the interaction is the interaction energy and not gravity. Therefore weak coupling at the length $L$ replaces the Planck length here.
+
+\section{Energy and momentum}\label{sec:EP}
+We use the setting of \Pn{Theorem 3}. Let $e\in\R^3$ be a unit vector and $\Sigma_s=\{\tau=s\theta\ell\}$ with a small $\theta$.
+
+\smallskip\noindent\textbf{Hypotheses.} (H1) without shift, with $q=O(|\xi|^{-\beta})$, $\beta\in(\half,1]$, and with $|\partial^jF|\le\Lambda_j\ell^{-j}$; (H3), (H4), and (H5) for the coupled fields. (H2) is not needed. There are spinor fields $\lambda_\pm$ on $\{|s|\le\half\}$ that solve Witten's equation \emph{for the metric} $\gt=Fg$ on every $\Sigma_s$, with the limits, the bounds and the lower bound for $|\det(\lambda_+,\lambda_-)|$ stated before \Pn{Theorem 3}. Let
+\begin{equation}\label{Gl}
+\cW_\pm=\int\chi_0(s)^2ds\int_{\Sigma_s}|\widetilde\nabla\lambda_\pm|^2\,\dvt,\qquad\cG_\lambda=\int D_\lambda^2\,d^3\xi ,
+\end{equation}
+where $D_\lambda$ is the function in \Pn{(1.12)}, which contains the derivatives of $q$ and of $\lambda_\pm$, plus $\sum_{i\ge0,\,j\ge1,\,i+j\le m}\ell^{j-1}\sup|\partial_s^i\,\partial_\xi^j|_s\,F|$ over the same sets.
+
+\smallskip\noindent\textbf{Corollary \ref{C3}, precise form.} \emph{For $0\le v<1$, with the number $n_{1/2}$ of the Dirac fields,
+\begin{equation}\label{EvP}
+E-v\,P\cdot e\ \ge\ (1-v)\,\frac{\cW_++\cW_-}{8\pi G}-C\,\frac\hbar{L^2}\,\cG_\lambda\,\Bigl[\frac{\Theta_*}{1-v}+\frac{n_{1/2}}{(1-v)^3}\Bigr].
+\end{equation}
+If this holds for $e=P/|P|$ and $\cG_\lambda\le\Lambda_1(\cW_++\cW_-)$, then $E\ge(1-\delta)|P|$ with
+$$\delta=C\max\bigl\{(\Theta_*\Lambda_1)^{1/2}\,\lP/L,\ (n_{1/2}\Lambda_1)^{1/4}(\lP/L)^{1/2}\bigr\},$$
+provided that $\delta\le1$.} $E$ and $P$ are those of $g$, by Lemma~\ref{same}.
+\begin{proof}
+Apply \Pn{(13.1)} to $\gt$. With the vectors $Y_\pm$ of the spinors, formed with $\gt$, and $Y_v=\half(1+v)Y_++\half(1-v)Y_-$ the terms with $\cW_\pm$ are as there, and by the proof of Lemma~\ref{fl} the flux of $F^{-1}T$ along $Y_v$ for $\gt$ is $\int\chi_0^2ds\int_{\Sigma_s}T(n,Y_v)\,\dv$. The last term of \eqref{fr} and $T^\cl$ give contributions that are not negative, because $Y_v$ is timelike and future directed. For the minimal tensors we repeat the proof of \Pn{Theorem 3}. For minimally coupled fields nothing changes. For a coupled field Lemma~\ref{cl} holds for the surfaces $\Sigma_s$; its proof does not contain $X$ or $Y$. Since $-\gt(Y_v,Y_v)\ge c(1-v)$ as in \PM, classical solutions satisfy $c\,(1-v)\int\vp|\alpha|^2\le P_v[\phi_\alpha]\le C\int\vp|\alpha|^2$, where $P_v$ is the expression with $Y_v$. The identity \eqref{idV} holds with $Z_v$ and with $B_v=\half V'((\cA-1)\Yh+\bb)$, formed with $y=Y_v-X_v$. $Y_v$ is a quadratic expression in $\lambda_\pm$ times the frame of $\gt$, and this frame contains $F^{-1/2}$. So $D_\lambda$ bounds $Z_v$. The proofs of Propositions~\ref{pair} and~\ref{vac} and of Lemma~\ref{vin} give $\|K_v\|_*^2\le C\min(1,(\ms L)^{-2})L^{-2}\cG_\lambda$ and the same bound for the value in the state ``in''. By \Mn{Lemma 5.1} the pair part costs a factor $1/(1-v)$. The choice of $v$ is that of \PM.
+\end{proof}
+We do not carry out the method of Section~\ref{sec:one} for the momentum. Its price $C\theta^2\cG_\lambda/G$ would have to be compared with $(1-v)(\cW_++\cW_-)/G$. So $\theta$ would depend on $v$, and at best one could get $E\ge v|P|$ for a fixed $v<1$ in this way.
+
+\section{Two examples}\label{sec:ex}
+\subsection{Negative energy density of classical size: proof of Proposition \ref{ex}}
+We use lengths in units of $L$. A symmetric tensor has the margin $m_0$ if $\rho-2|J|-|S|\ge m_0$ in orthonormal frames, with density $\rho$, momentum density $J$ and stresses $S$. Margin $\ge0$ implies the dominant energy condition.
+
+\emph{Step 1: a wave.} Let $f$ be a smooth radial solution of $\Box f=0$ in flat space that is even in $t$ and has an amplitude in $C_c^\infty(\R^3\setminus\{0\})$, with $f(0)=1$ and with $\ddot f(0)$ of the sign of $\xi$. Such functions exist: for $f=(\mathsf h(t+r)-\mathsf h(t-r))/r$ with an odd function $\mathsf h$ one has $f(t,0)=2\mathsf h'(t)$, and a combination of two of them has the values asked for. At $t=0$, $r=0$ we have $df=0$ and $\Delta f=\ddot f$. So \eqref{tensors} in flat space gives there
+$$\Tx_{00}[f]=-2\xi f\ddot f<0,\qquad\Tx_{0i}[f]=0,\qquad\Tx_{ij}[f]=\tfrac13\Tx_{00}[f]\,\delta_{ij} .$$
+Hence $-\Tx[f]$ has the margin $\frac43\xi f\ddot f>0$ at this point, and a margin $2c_1>0$ for $r\le2\kappa$, $|t|\le a$, if $\kappa$ and $a$ are small.
+
+\emph{Step 2: the metric.} Let $s_0\ge0$ and $b_0\ge0$ be the radial functions in \Mn{Section 10, Step 2}: $s_0=0$ for $r\le\kappa$, $s_0>0$ for $r>\kappa$, $s_0=r^{-4}$ for $r\ge1$; $b_0$ is a bump with support in $r<\kappa$, and we take $b_0(0)>0$. Let $-\Delta\psi_1=s_0$, $-\Delta\psi_2=b_0$ and
+$$g=-u_0^{-4}dt^2+u_0^4dx^2,\qquad u_0=1+\eps\psi_1-\eta_0\psi_2 .$$
+As shown there, $G_{ab}$ has a margin of at least $-C\eta_0$ for $r\le2\kappa$ and of at least $c\,\eps(1+r)^{-4}$ for $r\ge2\kappa$, if $\eps$ and $\eta_0$ are small and $\eta_0\le\eps$. For $r\le\kappa$ one has $G(n,n)=-4\eta_0b_0u_0^{-5}$.
+
+\emph{Step 3: the state.} Let $g'$ be the metric with the auxiliary past formed with $a$ in place of $\theta$, and $V'$ the potential $\xi R$ switched off as in Section~\ref{sec:two}. Take the coherent state over the state ``in'' of $(g',V')$ whose classical part $\phi_A$ is equal to $Af$ in the flat past, with $8\pi GA^2=\eps^2$. For $\eps\to0$ $\phi_A/A\to f$ with all derivatives on bounded sets, and $|\partial^\alpha\phi_A|\le C_NA(1+r)^{-N}$ on $\Omega_a$, as for the packets in \Mn{Section 10}. So $-8\pi G\,\Tx[\phi_A]$ has a margin of at least $c_1\eps^2$ for $r\le2\kappa$, and it is at most $C_N\eps^2(1+r)^{-N}$ for $r\ge2\kappa$. By Proposition~\ref{vac} the part of the state ``in'' satisfies $8\pi G|\av{\Tx}_\inn|\le C\Theta_*\,\lP^2\,\eps\,(1+r)^{-4}$, where now $\lP$ is measured in units of $L$; $\Theta_*\lP^2$ tends to $0$ for large $L$, because $\Theta_*$ grows like $\log L$ only. Put $\eta_0=c_2\eps^2$ with a small number $c_2$, then choose $\eps$ small and then $L$ large. Then
+$$T^\cl:=\frac{G_{ab}}{8\pi G}-\av{\Tx_{ab}}$$
+has a positive margin on $\Omega_a$. It is conserved, and all parts are $O(r^{-4})$. At $r=0$ both $\av{\Tx}(n,n)$ and $G(n,n)$ are negative, and of the order $-\eps^2/G$ in units of $L$.
+
+\emph{Step 4: the hypotheses.} By Step 3 $F-1=-8\pi G\xi(\phi_A^2+\Phi_\inn)$ is $O(\eps^2(1+r)^{-N})+O(\lP^2\eps(1+r)^{-3})$ up to logarithms, which gives (H1) for $F$. $\gt=Fg$ is spherically symmetric, and the mean curvature of the slices $t=\sigma$ for $\gt$ is $O(\eps^2(1+r)^{-N})+O(\lP^2\eps(1+r)^{-7/2})$. As in \Pn{Section 12.4, Step 4} slices $t=\sigma+v_\sigma(x)$ with vanishing mean curvature and $v_\sigma=O(1/r)$ exist by the implicit function theorem. Their metric is $\ut^4\delta$ in isotropic coordinates, $\kt=\delta$, and $\ut=u_0F^{1/4}$ up to smaller terms. All deviations are $O(\eps/(1+r))$ with their derivatives, on one scale. So (H1) to (H5) hold with constants that do not depend on $\eps$ and $L$. Finally $\cG\le C\eps^2$, for all $\theta\le\frac a8$ with the same $C$, since $D$ becomes smaller if $\theta$ is made smaller, and $\cE\ge\int\eta_Ldt\int|\partial\ut|^2d^3x\ge c\,\eps^2$. So $\Lambda_1$ depends neither on $\theta$ nor on $\eps$ and $L$, and the condition on $L$ is satisfied for large $L$. \hfill$\qed$
+
+\smallskip
+The mass of this example is positive by the theorems, and one can also read it off from $u_0$ and $F$ far away. So it is no test of the theorems. It shows that they apply where the energy density is negative without a factor $\hbar$.
+
+\subsection{Initial data with $F<0$: proof of Proposition \ref{neg}}
+Let $K=0$, $\dot\phi=0$ and let the space metric be $\chi^4\delta$. The momentum constraint is $0=0$ for dust at rest. Since $\nabla_n\nabla_n$ cancels in $g(n,n)\Box-\nabla_n\nabla_n$,
+$$G(n,n)=-4\chi^{-5}\Delta\chi,\qquad\Tx(n,n)=\half\chi^{-4}|\partial\phi|^2-\xi\chi^{-6}\operatorname{div}(\chi^2\,\partial\phi^2)+\xi\,G(n,n)\,\phi^2 .$$
+The dust with density $\rho$ satisfies the constraint if
+\begin{equation}\label{rho}
+\chi^5\rho=-\frac{F\Delta\chi}{2\pi G}-\half\chi|\partial\phi|^2+\xi\bigl(\chi\,\Delta\phi^2+2\,\partial\chi\cdot\partial\phi^2\bigr),\qquad F=1-8\pi G\xi\phi^2 .
+\end{equation}
+For functions of $Y=(1+r^2)^{-1/2}\in(0,1]$ the flat Laplace operator is $Y^4[(1-Y^2)\partial_Y^2-3Y\partial_Y]$, and $GM=2\,\partial_Y\chi(0)$.
+
+(a) \eqref{rho} becomes
+$$2\pi G\,\chi^5\rho=Y^4\Bigl(\tfrac35-\tfrac95Y+\tfrac{12488}5Y^2-2700\,Y^3-8050\,Y^4+6300\,Y^5+5250\,Y^6\Bigr).$$
+The polynomial in brackets is positive on $[0,1]$: its Bernstein coefficients are positive on each interval of a finite cover, in exact arithmetic. $\chi\ge\frac1{10}$, $GM=-\frac65$, and $F=1-1000\,Y^4$.
+
+(b) The program writes the bracket on each of the $22$ intervals between the knots as a polynomial with rational coefficients and proves in the same way that it is positive on $[0,1]$ and that $\chi>0$, with $\chi\ge0.026$ in the middle. $GM=-\frac{99999}{500000}$. The spline $\chi$ is of class $C^2$. A smoothing near the interior knots changes $\chi$, $\partial\chi$, $\partial^2\chi$ by arbitrarily small amounts, so all strict inequalities remain true, and the mass does not change. \hfill$\qed$
+
+\smallskip
+The density $\rho$ is measured in the metric $\chi^4\delta$ itself, and the stress tensor of dust obeys the dominant energy condition there. The programs also check that weaker fields with $F>0$ and the same $\chi$ do not work: then $\rho$ is negative somewhere, as it has to be.
+
+\section{Remarks}\label{sec:rem}
+\textbf{Sizes.} For $L=10^{-15}$ m, the size of nucleons, $L^2/\lP^2=3.8\cdot10^{39}$ has to beat a constant times $\Theta_*$. The constant is not known. It grows if the lower bound of $F$ becomes small and if $|\xi|$ becomes large. So this is a comparison of sizes and not a statement about a body with such structure.
+
+\smallskip\noindent\textbf{The two metrics.} The theorems are about the metric $g$ in which the other matter moves in the usual way. $\gt$ is a tool. By Lemma~\ref{same} the total mass is the same for both.
+
+\smallskip\noindent\textbf{Other normalisations.} If $\Phi_i$ is replaced by $\Phi_i+\hbar\beta_iR$ with numbers $\beta_i$, then $F$ and $\Tz$ change and \eqref{SCE} does not. The theorems hold for each fixed choice, with the same $M$ and with the term $\sum|\beta_i|$ added to $\Theta_*$: the sum of the tensors $\Tz$ changes by $-\hbar\sum\xi_i\beta_i(g_{ab}\Box-\nabla_a\nabla_b+G_{ab})R$, and in the slices of the window integration by parts shows that the flux of this tensor is at most $C\hbar\sum|\beta_i|L^{-2}\cG$. In \eqref{split} there is in addition the term $-\hbar\sum\beta_i\Qt[w,w^{-2}R]$, which has the same bound.
+
+\smallskip\noindent\textbf{Programs.} The proofs are by hand. Three programs test formulas and examples, not estimates, apart from the certificates in Proposition~\ref{neg}, which they prove in exact arithmetic. They contain controls that have to fail. They need Python only and are at
+\begin{center}\url{https://github.com/arhancanli/quantavane-positive-mass-curvature-coupling}\end{center}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \texttt{frame\_identities.py}: \eqref{fr}, the identities of Lemma~\ref{ids}, the identity \eqref{split} for a classical field with $\xi=\frac37$ and a mass, the conservation laws in Section~\ref{sec:ren}, the two formulas before \eqref{rho}, and the numbers $a_3$, $a_4$; exact arithmetic at one point of a random metric;
+\item \texttt{negative\_mass\_data.py}: the certificates for Proposition~\ref{neg}, with fractions;
+\item \texttt{mass\_in\_two\_metrics.py}: the mass of one classical configuration from the constraint of $g$, from the constraint of $\gt$ and from \eqref{exact}, in $18$ cases, in floating point arithmetic.
+\end{itemize}
+
+\smallskip\noindent\textbf{Status.} This is a preprint. It has not been peer reviewed. AI tools were used for assistance in all parts of this work: the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{BV0} C.~Barcel\'o, M.~Visser, Traversable wormholes from massless conformally coupled scalar fields, Phys.\ Lett.\ B 466 (1999) 127--134, arXiv:gr-qc/9908029.
+\bibitem{BV} C.~Barcel\'o, M.~Visser, Scalar fields, energy conditions, and traversable wormholes, Class.\ Quantum Grav.\ 17 (2000) 3843--3864, arXiv:gr-qc/0003025.
+\bibitem{BV2} C.~Barcel\'o, M.~Visser, Twilight for the energy conditions?, Int.\ J.\ Mod.\ Phys.\ D 11 (2002) 1553--1560, arXiv:gr-qc/0205066.
+\bibitem{Be} J.~D.~Bekenstein, Exact solutions of Einstein--conformal scalar equations, Ann.\ Phys.\ 82 (1974) 535--547.
+\bibitem{BKKS} H.~L.~Bray, D.~P.~Kazaras, M.~A.~Khuri, D.~L.~Stern, Harmonic functions and the mass of 3-dimensional asymptotically flat Riemannian manifolds, J.\ Geom.\ Anal.\ 32 (2022) 184, arXiv:1911.06754.
+\bibitem{M1} A.~Canli, Positive mass of moving systems in semiclassical gravity, preprint, version 1.0 (2026), \url{https://github.com/arhancanli/quantavane-positive-mass-moving-systems}.
+\bibitem{PM} A.~Canli, Positive mass of systems of any size in semiclassical gravity, and negative mass at the Planck scale, preprint, version 2.0 (2026), \url{https://github.com/arhancanli/quantavane-positive-mass-any-size}.
+\bibitem{CJP} S.~Coleman, R.~Jackiw, H.~D.~Politzer, Spontaneous symmetry breaking in the $O(N)$ model for large $N$, Phys.\ Rev.\ D 10 (1974) 2491--2499.
+\bibitem{FO} C.~J.~Fewster, L.~W.~Osterbrink, Quantum energy inequalities for the non-minimally coupled scalar field, J.\ Phys.\ A 41 (2008) 025402, arXiv:0708.2450.
+\bibitem{FW} \'E.~\'E.~Flanagan, R.~M.~Wald, Does back reaction enforce the averaged null energy condition in semiclassical gravity?, Phys.\ Rev.\ D 54 (1996) 6233--6283, arXiv:gr-qc/9602052.
+\bibitem{FFKP} J.~R.~Fliss, B.~Freivogel, E.-A.~Kontou, D.~Pardo Santos, Non-minimal coupling, negative null energy, and effective field theory, SciPost Phys.\ 16 (2024) 119, arXiv:2309.10848.
+\bibitem{HKP} E.~Hafemann, E.-A.~Kontou, J.~A.~Procter, Positive energy theorem with weakened energy conditions and applications in semiclassical gravity, arXiv:2612.03733.
+\bibitem{HH} J.~B.~Hartle, G.~T.~Horowitz, Ground-state expectation value of the metric in the $1/N$ or semiclassical approximation to quantum gravity, Phys.\ Rev.\ D 24 (1981) 257--274.
+\bibitem{HW1} S.~Hollands, R.~M.~Wald, Local Wick polynomials and time ordered products of quantum fields in curved spacetime, Commun.\ Math.\ Phys.\ 223 (2001) 289--326, arXiv:gr-qc/0103074.
+\bibitem{HW2} S.~Hollands, R.~M.~Wald, Conservation of the stress tensor in perturbative interacting quantum field theory in curved spacetimes, Rev.\ Math.\ Phys.\ 17 (2005) 227--312, arXiv:gr-qc/0404074.
+\bibitem{KS} E.-A.~Kontou, K.~Sanders, Energy conditions in general relativity and quantum field theory, Class.\ Quantum Grav.\ 37 (2020) 193001, arXiv:2003.01815.
+\bibitem{LLMV} A.~G.~S.~Landulfo, W.~C.~C.~Lima, G.~E.~A.~Matsas, D.~A.~T.~Vanzella, Particle creation due to tachyonic instability in relativistic stars, Phys.\ Rev.\ D 86 (2012) 104025, arXiv:1204.3654.
+\bibitem{LMV} W.~C.~C.~Lima, G.~E.~A.~Matsas, D.~A.~T.~Vanzella, Awaking the vacuum in relativistic stars, Phys.\ Rev.\ Lett.\ 105 (2010) 151102, arXiv:1009.1771.
+\bibitem{LV} W.~C.~C.~Lima, D.~A.~T.~Vanzella, Gravity-induced vacuum dominance, Phys.\ Rev.\ Lett.\ 104 (2010) 161102, arXiv:1003.3421.
+\bibitem{MS} G.~Magnano, L.~M.~Soko\l owski, On physical equivalence between nonlinear gravity theories and a general-relativistic self-gravitating scalar field, Phys.\ Rev.\ D 50 (1994) 5039--5059, arXiv:gr-qc/9312008.
+\bibitem{Mo} V.~Moretti, Proof of the symmetry of the off-diagonal Hadamard/Seeley--DeWitt's coefficients in $C^\infty$ Lorentzian manifolds by a local Wick rotation, Commun.\ Math.\ Phys.\ 212 (2000) 165--189, arXiv:gr-qc/9908068.
+\bibitem{Mo2} V.~Moretti, Comments on the stress-energy tensor operator in curved spacetime, Commun.\ Math.\ Phys.\ 232 (2003) 189--221, arXiv:gr-qc/0109048.
+\bibitem{SY1} R.~Schoen, S.-T.~Yau, On the proof of the positive mass conjecture in general relativity, Commun.\ Math.\ Phys.\ 65 (1979) 45--76.
+\bibitem{SY2} R.~Schoen, S.-T.~Yau, Proof of the positive mass theorem II, Commun.\ Math.\ Phys.\ 79 (1981) 231--260.
+\bibitem{So} L.~M.~Soko\l owski, Physical versions of nonlinear gravity theories and positivity of energy, Class.\ Quantum Grav.\ 6 (1989) 2045.
+\bibitem{Wa} R.~M.~Wald, The back reaction effect in particle creation in curved spacetime, Commun.\ Math.\ Phys.\ 54 (1977) 1--19.
+\bibitem{Wi} E.~Witten, A new proof of the positive energy theorem, Commun.\ Math.\ Phys.\ 80 (1981) 381--402.
+\end{thebibliography}
+\end{document}
